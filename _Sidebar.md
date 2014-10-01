@@ -1,2 +1,8 @@
 [Home](Home)
-   [Core](Core)
+***
+
+[Core](Core)
+***
+
+[Faces](Faces)
+***
