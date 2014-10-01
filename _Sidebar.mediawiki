@@ -1,0 +1,7 @@
+[[Home|Home]]
+
+[[Configuração|Configuração]]
+
+[[Core|Core]]
+
+[[Faces|Faces]]
