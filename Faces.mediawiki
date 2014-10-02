@@ -230,6 +230,7 @@ public class ListarPessoasController extends Controller
 ;@BusinessMessages
 Este interceptador é responsável por capturar as [[BusinessException|https://github.com/Surittec/suri-cdi/blob/master/core/src/main/java/br/com/surittec/suricdi/core/exception/BusinessException.java]] e transformá-las em mensagens de erro do JSF. Ou seja, ao lançar uma BusinessException na camada de Negócio, não é necessário que na controladora tenha o tratamento da exceção, pois será realizado automaticamente por este interceptador.
 
+
 A classe suporte Controller já possui essa anotação, logo todas as controladoras que estendam de Controller já terão o interceptor ativado, não sendo necessário adicionar a anotação em sua controladora.
 
 == Rewrite ==
