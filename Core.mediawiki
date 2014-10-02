@@ -6,12 +6,12 @@ Com o intuito de reaproveiar componentes e extensões já implementadas para o C
 
 == Visão ==
 
-Por ser um módulo que utilize CDI, o projeto pode ser utilizado em qualquer ambiente que suporte a criação de ''CDI Beans''. Isto permite seu uso em sistemas negociais independente de interface visual.
+Por ser um módulo que utilize CDI, o projeto em que for utilizado pode ser executado em qualquer ambiente que suporte a criação de ''CDI Beans''. Isto permite seu uso em sistemas negociais independente de interface visual.
 
 Também é opcional o uso de banco de dados. Mesmo tendo suporte e oferecendo abstrações da JPA para a persistência de dados, não é obrigatório a conexão e o uso de um banco para utilizar este módulo.
 
 == Ferramentas ==
 
 Este módulo está dividido em dois principais grupos semânticos do ponto de vista arquitetural:
-; [[Repository|Repository]];
-; [[Service|Service]].
+; [[Repository|Repository]] - classes que tratam a validação e persistência das entidades manipuladas;
+; [[Service|Service]] - classes que encapsulam controles de suporte ao negocio.
