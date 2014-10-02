@@ -6,3 +6,5 @@ O projeto está dividido em sub módulos:
 
 Além disso, possuí dependências com outras bibliotecas utilitárias:
 * [Util](https://github.com/Surittec/suri-util): Utilitários para todas as arquiteturas desenvolvidas.
+
+Caso já conheça o projeto e deseje utiliza-lo, veja nosso [guia de configuração](Configuração).
