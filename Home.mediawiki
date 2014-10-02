@@ -11,7 +11,10 @@ No desenvolvimento de uma aplicação Java web nos deparamos com uma série de d
 
 A arquitetura SURI-CDI surge justamente na tentativa de resolver esses problemas que sempre enfrentamos nos projetos, otimizando no tempo de codificação, reaproveitando códigos e ajudando a produzir aplicações mais seguras e com menos erros.
 
+Além disso, é premissa da arquitetura ser o menos intrusiva o possível, fornecendo a flexibilidade ao desenvolvedor de utilizar o que desejar e quando desejar, sem engessar!
 
+=== Conceito ===
+A arquitetura SURI-CDI não quer reinventar a roda 
 O projeto está dividido em sub módulos:
 * [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]: Camadas de negócio, com [[EJB|http://www.oracle.com/technetwork/java/javaee/ejb/index.html]] e [[CDI|http://weld.cdi-spec.org/]], e persistência, com [[JPA 2.0|http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html]];
 * [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]: Camada de apresentação, com [[JSF|https://javaserverfaces.java.net/]], [[Primefaces|http://www.primefaces.org/]] e [[Rewrite|http://ocpsoft.org/rewrite/]].
