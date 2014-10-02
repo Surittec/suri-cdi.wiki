@@ -1,1 +1,15 @@
 = Core =
+
+O módulo core foi concebido para auxiliar o desenvolvimento de aplicações que utilizem os padrões negociais do JEE6. Para isso, adotou-se o CDI e o EJB como tecnologias padrão para o desenvolvimento de componentes, e a JPA para persistência de dados.
+
+Com o intuito de reaproveiar componentes e extensões já implementadas para o CDI, utilizou-se o framework DeltaSpike. Este não foi totalmente incorporado ao Suri-CDI, apenas os módulos de maior interesse foram agregados. Certas extensões do Deltaspike foram mantidas, outras especializadas e algumas desabilitadas para que alguns comportamentos fossem possíveis nas aplicações.
+
+== Visão ==
+
+Por ser um módulo que utilize CDI, o projeto possuí um arquivo <code>beans.xml</code> para informar ao ''container'' sobre a inicialização dos CDI Beans.
+
+== Ferramentas ==
+
+Este módulo está dividido em dois grupos semânticos:
+; [[Repository|Repository]];
+; [[Service|Service]].
