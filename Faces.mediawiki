@@ -1,1 +1,7 @@
 = Faces =
+Camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
+Tecnologias que são utilizadas no módulo:
+* JSF 2
+* Rewrite
+* Primefaces
+
