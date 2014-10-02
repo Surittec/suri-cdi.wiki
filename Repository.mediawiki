@@ -7,13 +7,31 @@ Com o objetivo de facilitar e reutilizar código de persistência para as entida
 
 == Support ==
 
+O Suri-CDI disponibiliza os métodos da JPA em classes de suporte para facilitar a construção de repositórios. Para isso, basta que em seu projeto haja uma fábrica para o EntityManager, como por exemplo:
+
+<source lang="java">
+public class EntityManagerProducer {
+
+	@PersistenceContext
+	private EntityManager entityManager;
+	
+	@Produces
+	public EntityManager produceEntityManager(){
+		return entityManager;
+	}
+	
+}
+</source>
+
+A lógica da criação do EntityManager fica a cargo de cada aplicação e pode ser dependente do contexto em que for injetada. Isso permite o uso de mais de um PersistenceUnit e sua correta gestão nos repositórios
+
 As operações de manipulação de entidades utilizando JPA são encapsuladas em duas classes
 
 === EntityRepository ===
 
 Essa classe serve como suporte para que o desenvolvedor possa especializar a persistência para cada entidade. É possível, por exemplo, criar uma PessoaService herdando de EntityRepository e reaproveitar vários métodos de persistência dessa entidade, dando a comodidade ao desenvolvedor de implementar apenas as operações específicas que desejar.
 
-Dentre as diversas operações providas, temos:
+Dentre as diversas operações providas, podemos destacar algumas como:
 
 <source lang="java">
 /**
@@ -25,29 +43,19 @@ Dentre as diversas operações providas, temos:
  * @param entity            Entity to save.
  * @return                  Returns the modified entity.
  */
-public E save(E entity){
-	if (EntityUtil.isNew(entityManager, entity)){
-		entityManager.persist(entity);
-		return entity;
-	}
-	return entityManager.merge(entity);
-}
+public E save(E entity);
 
 /**
  * Convenience access to {@link javax.persistence.EntityManager#remove(Object)}.
  * @param entity            Entity to remove.
  */
-public void remove(E entity){
-	entityManager.remove(contains(entity) ? entity : entityManager.merge(entity));
-}
+public void remove(E entity);
 
 /**
  * Convenience access to {@link javax.persistence.EntityManager#refresh(Object)}.
  * @param entity            Entity to refresh.
  */
-public void refresh(E entity){
-	entityManager.refresh(entity);
-}
+public void refresh(E entity);
 
 /**
  * Remove the given entity from the persistence context, causing
@@ -59,9 +67,7 @@ public void refresh(E entity){
  * @param entity  entity instance
  * @throws IllegalArgumentException if the instance is not an entity
  */
-public void detach(E entity) {
-	entityManager.detach(entity);
-}
+public void detach(E entity);
 
 /**
  * Entity lookup by primary key. Convenicence method around
@@ -69,17 +75,13 @@ public void detach(E entity) {
  * @param primaryKey        DB primary key.
  * @return                  Entity identified by primary or null if it does not exist.
  */
-public E findBy(PK primaryKey){
-	return entityManager.find(type, primaryKey);
-}
+public E findBy(PK primaryKey);
 
 /**
  * Lookup all existing entities of entity class {@code <E>}.
  * @return                  List of entities, empty if none found.
  */
-public List<E> findAll(){
-	return jpql().from(EntityUtil.getEntityName(entityManager, type)).getResultList(type);
-}
+public List<E> findAll();
 
 /**
  * Find entities by the given named query.
@@ -87,15 +89,7 @@ public List<E> findAll(){
  * @param params 	        Named Query parameters
  * @return                  List of entities, empty if none found.
  */
-public List<E> findByNamedQuery(String namedQuery, Map<String, Object> params){
-	TypedQuery<E> query = entityManager.createNamedQuery(namedQuery, type);
-	if(params != null){
-		for(String paramName : params.keySet()){
-			query.setParameter(paramName, params.get(paramName));
-		}
-	}
-	return query.getResultList();
-}
+public List<E> findByNamedQuery(String namedQuery, Map<String, Object> params);
 
 /**
  * Find single entity by the given named query.
@@ -103,21 +97,22 @@ public List<E> findByNamedQuery(String namedQuery, Map<String, Object> params){
  * @param params 	        Named Query parameters
  * @return                  Entity
  */
-public E findUniqueByNamedQuery(String namedQuery, Map<String, Object> params){
-	TypedQuery<E> query = entityManager.createNamedQuery(namedQuery, type);
-	if(params != null){
-		for(String paramName : params.keySet()){
-			query.setParameter(paramName, params.get(paramName));
-		}
-	}
-	return query.getSingleResult();
-}
+public E findUniqueByNamedQuery(String namedQuery, Map<String, Object> params);
 </source>
 
 === GenericEntityRepository ===
 
-<source lang="java">
+O GenericEntityRepository é uma classe abstrata que provê os mesmos métodos que a EntityRepository, mas com a possibilidade de ser aplicável a qualquer entidade do projeto.
 
+Por ser abstrata, não pode ser criado um componente CDI diretamente desta classe. Para utiliza-la em um projeto basta estende-la em uma classe concreta e utiliza-la como CDI em outras classes
+
+<source lang="java">
+public class GenericEntityRepository extends br.com.surittec.suricdi.core.repository.GenericEntityRepository{}
+
+...
+
+@Inject
+private GenericEntityRepository genericEntityRepository;
 </source>
 
 == Query ==
