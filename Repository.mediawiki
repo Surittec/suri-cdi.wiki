@@ -23,58 +23,58 @@ A configuração da query será feita orientada a objeto e de maneira simular a 
 
 Ao final da configuração, os resultados podem ser obtidos em lista ou por um resultado único.
 <source lang="java">
-	/**
-	 * Retorna uma lista de entidades que atendem aos critérios da busca.
-	 * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
-	 * 
-	 * @param resultType
-	 * @return
-	 */
-	@SuppressWarnings("unchecked")
-	public <T> List<T> getResultList(Class<T> resultType);
+/**
+ * Retorna uma lista de entidades que atendem aos critérios da busca.
+ * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
+ * 
+ * @param resultType
+ * @return
+ */
+@SuppressWarnings("unchecked")
+public <T> List<T> getResultList(Class<T> resultType);
 
-	/**
-	 * Retorna uma lista de entidades que atendem aos critérios da busca.
-	 * 
-	 * @return
-	 */
-	public List<?> getResultList();
+/**
+ * Retorna uma lista de entidades que atendem aos critérios da busca.
+ * 
+ * @return
+ */
+public List<?> getResultList();
 
-	/**
-	 * Retorna uma única entidade que atenda aos critérios da busca.
-	 * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
-	 * 
-	 * @param resultType
-	 * @return
-	 */
-	@SuppressWarnings("unchecked")
-	public <T> T getSingleResult(Class<T> resultType);
+/**
+ * Retorna uma única entidade que atenda aos critérios da busca.
+ * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
+ * 
+ * @param resultType
+ * @return
+ */
+@SuppressWarnings("unchecked")
+public <T> T getSingleResult(Class<T> resultType);
 
-	/**
-	 * Retorna uma única entidade que atenda aos critérios da busca.
-	 * 
-	 * @return
-	 */
-	public Object getSingleResult();
+/**
+ * Retorna uma única entidade que atenda aos critérios da busca.
+ * 
+ * @return
+ */
+public Object getSingleResult();
 
-	/**
-	 * Retorna uma única entidade que atenda aos critérios da busca.
-	 * Trata o caso de não haver resultado, retornando <code>null</code>.
-	 * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
-	 * 
-	 * @param resultType
-	 * @return
-	 */
-	@SuppressWarnings("unchecked")
-	public <T> T getAnyResult(Class<T> resultType);
+/**
+ * Retorna uma única entidade que atenda aos critérios da busca.
+ * Trata o caso de não haver resultado, retornando <code>null</code>.
+ * Já faz o <code>cast</code> para a classe <code>resultType</code> passada.
+ * 
+ * @param resultType
+ * @return
+ */
+@SuppressWarnings("unchecked")
+public <T> T getAnyResult(Class<T> resultType);
 
-	/**
-	 * Retorna uma única entidade que atenda aos critérios da busca.
-	 * Trata o caso de não haver resultado, retornando <code>null</code>.
-	 * 
-	 * @return
-	 */
-	public Object getAnyResult();
+/**
+ * Retorna uma única entidade que atenda aos critérios da busca.
+ * Trata o caso de não haver resultado, retornando <code>null</code>.
+ * 
+ * @return
+ */
+public Object getAnyResult();
 </source>
 
 == Validation ==
