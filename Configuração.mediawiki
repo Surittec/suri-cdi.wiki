@@ -3,7 +3,6 @@ Para configurar o uso da arquitetura em seu projeto, basta realizar os poucos pa
 == Maven ==
 
 Informe o suri-repo para o maven:
-
 <source lang="xml">
 <repositories>
 	<repository>
@@ -13,9 +12,8 @@ Informe o suri-repo para o maven:
 	</repository>
 </repositories>
 </source>
-
-Inclua a dependência no pom.xml
-
+<br/>
+Caso o projeto for Java Web com JSF, basta incluir no pom.xml a dependência:
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
@@ -23,3 +21,14 @@ Inclua a dependência no pom.xml
 	<version>1.0.0</version>
 </dependency>
 </source>
+Dessa maneira, os módulos core e util serão automaticamente importados.
+<br/>
+Se o projeto for apenas utilizando CDI, inclua a dependência:
+<source lang="xml">
+<dependency>
+	<groupId>br.com.surittec</groupId>
+	<artifactId>suri-cdi-core</artifactId>
+	<version>1.0.0</version>
+</dependency>
+</source>
+De maneira similar a anterior, teremos o projeto Util importado.
