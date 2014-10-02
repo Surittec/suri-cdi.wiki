@@ -27,7 +27,7 @@ Enfim, no nosso cotidiano vimos que basicamente 3 camadas são importantes e mui
 <br/>
 Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 ; [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]
-: Engloba a camada de Persistência e a camada de Negócio. Não define a tecnologia da camada de visão será utilizada. Ou seja, se o seu projeto não utiliza JSF, utilize apenas o módulo Core.
+: Engloba a camada de Persistência e a camada de Negócio. Não define a tecnologia da camada de visão que será utilizada. Ou seja, se o seu projeto não utiliza JSF, utilize apenas o módulo Core.
 : Tecnologias que são utilizadas no módulo:
 :: * EJB 3.1
 :: * CDI
@@ -42,6 +42,6 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 :: * [[Primefaces|http://primefaces.org/]]
 
 === Quickstart ===
-Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta "example" na raiz do projeto.
+Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta [[example|https://github.com/Surittec/suri-cdi/tree/master/example]] na raiz do projeto.
 
-Caso queira já partir para criação de seu projeto comece pela guie de [[Configuração|Configuração]].
+Caso queira já partir para criação de seu projeto comece pela guia de [[Configuração|Configuração]].
