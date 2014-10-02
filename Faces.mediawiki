@@ -219,7 +219,7 @@ Mas para facilitar um pouco a vida, provemos os seguintes esteriótipos:
 :;@RequestController
 :: É o mesmo que: @Named + @RequestScoped
 
-
+<br/>
 Desta forma, sua controladora pode ser criada da seguinte forma:
 <source lang="java">
 @ViewController
