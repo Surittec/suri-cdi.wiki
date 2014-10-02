@@ -32,9 +32,13 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 :: * EJB 3.1
 :: * CDI
 :: * JPA 2
-:: * DeltaSpike Core
+:: * [[DeltaSpike Core|https://deltaspike.apache.org/]]
 ; [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]
-: Camada de apresentação, com [[JSF|https://javaserverfaces.java.net/]], [[Primefaces|http://www.primefaces.org/]] e [[Rewrite|http://ocpsoft.org/rewrite/]].
+: Camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
+: Tecnologias que são utilizadas no módulo:
+:: * JSF 2
+:: * [[Rewrite|http://ocpsoft.org/rewrite/]]
+:: * [[Primefaces|http://primefaces.org/]]
 
 Além disso, possuí dependências com outras bibliotecas utilitárias:
 * [[Util|https://github.com/Surittec/suri-util]]: Utilitários para todas as arquiteturas desenvolvidas.
