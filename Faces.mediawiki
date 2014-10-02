@@ -1,3 +1,4 @@
+__TOC__
 = Faces =
 O módulo Faces representa a camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
 
