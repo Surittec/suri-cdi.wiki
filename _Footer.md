@@ -1,1 +1,1 @@
-© Copyright 2014 SURITTEC
+© Copyright 2014 [SURITTEC](http://surittec.com.br)
