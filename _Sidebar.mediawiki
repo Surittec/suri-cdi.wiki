@@ -1,1 +1,9 @@
-__TOC__
+[[Home|Home]]
+
+[[Configuração|Configuração]]
+
+[[Core|Core]]
+* [[Repository|Repository]]
+* [[Service|Service]]
+
+[[Faces|Faces]]
