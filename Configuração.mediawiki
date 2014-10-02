@@ -37,7 +37,7 @@ Inclua a dependência:
 
 Ao incluir a dependência do módulo Faces, a dependência do módulo Core já é importada automaticamente. Logo, não há a necessidade de incluir a dependência do módulo Core.
 
-É necessário, também, configurar o Interceptor para tratar as mensagens das exceções negociais. No arquivo beans.xml de seu projeto configure:
+É necessário, também, configurar o Interceptor para tratar as mensagens das exceções negociais. No arquivo beans.xml de seu projeto, configure:
 <source lang="xml">
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
