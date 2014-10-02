@@ -13,7 +13,7 @@ A arquitetura Suri-CDI surge justamente na tentativa de resolver esses problemas
 
 Além disso, é premissa da arquitetura ser o menos intrusiva o possível, fornecendo a flexibilidade ao desenvolvedor de utilizar o que desejar e quando desejar, sem engessar!
 
-=== Conceito ===
+== Conceito ==
 A arquitetura Suri-CDI não quer reinventar a roda propondo uma série de camadas e nem diz que é obrigatório seguir as camadas que serão sugeridas, tão pouco que você não possa introduzir camadas se desejar.
 
 Enfim, no nosso cotidiano vimos que basicamente 3 camadas são importantes e muitas vezes suficientes, são elas:
@@ -41,7 +41,7 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 :: * [[Rewrite|http://ocpsoft.org/rewrite/]]
 :: * [[Primefaces|http://primefaces.org/]]
 
-=== Quickstart ===
+== Quickstart ==
 Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta [[example|https://github.com/Surittec/suri-cdi/tree/master/example]] na raiz do projeto.
 
 Caso queira já partir para criação de seu projeto, comece pela guia de [[Configuração|Configuração]].
