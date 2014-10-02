@@ -26,6 +26,7 @@ Inclua a dependência:
 Saiba mais sobre esse módulo [[Core|aqui]].
 
 == Faces ==
+Inclua a dependência:
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
