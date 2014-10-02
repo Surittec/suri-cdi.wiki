@@ -1,0 +1,1 @@
+Para configurar o uso da arquitetura em seu projeto, basta realizar os poucos passos descritos a seguir:
