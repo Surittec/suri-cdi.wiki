@@ -13,8 +13,8 @@ Informe o suri-repo para o maven:
 </repositories>
 </source>
 
-== Projetos CDI ==
-Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o módulo [[utilitário|https://github.com/Surittec/suri-util]] será automaticamente importado. A documentação do uso deste módulo encontra-se [[Core|aqui]].
+== Core ==
+Inclua a dependência:
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
@@ -23,8 +23,9 @@ Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o
 </dependency>
 </source>
 
-== Projetos JSF ==
-Caso o projeto seja Java Web com JSF, basta incluir a dependência abaixo. Dessa maneira, os módulos [[Core|core]] e [[utilitário|https://github.com/Surittec/suri-util]] serão automaticamente importados. A documentação do uso deste módulo encontra-se [[Faces|aqui]].
+Saiba mais sobre esse módulo [[Core|aqui]].
+
+== Faces ==
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
@@ -32,7 +33,10 @@ Caso o projeto seja Java Web com JSF, basta incluir a dependência abaixo. Dessa
 	<version>1.0.0</version>
 </dependency>
 </source>
-Nesse caso, ainda é necessário configurar o Interceptor para tratar as mensagens das exceções negociais:
+
+Ao incluir a dependência do módulo Faces, a dependência do módulo Core já é importada automaticamente. Logo, não há a necessidade de incluir a dependência do módulo Core.
+
+É necessário, também, configurar o Interceptor para tratar as mensagens das exceções negociais:
 <source lang="xml">
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -46,3 +50,5 @@ Nesse caso, ainda é necessário configurar o Interceptor para tratar as mensage
 	
 </beans>
 </source>
+
+Saiba mais sobre esse módulo [[Faces|aqui]].
