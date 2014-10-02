@@ -25,4 +25,12 @@ A arquitetura especializa esse comportamento e disponibiliza as validações par
 @Cpf
 @Column(name = "cpf", length = 11, unique = true, nullable = false)
 private String cpf;
+
+@Cnpj
+@Column(name = "cnpj", length = 14, unique = true, nullable = false)
+private String cnpj;
+
+@Email
+@Column(name = "email", length = 100, unique = true, nullable = false)
+private String email;
 </source>
