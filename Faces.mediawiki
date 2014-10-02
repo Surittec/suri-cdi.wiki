@@ -9,6 +9,11 @@ Neste módulo são utilizadas as tecnologias:
 * [[Primefaces|http://primefaces.org/]]
 
 == Controladoras ==
+=== Suporte ===
+
+=== Esteriótipos ===
+
+=== Interceptadores ===
 
 == Conversores ==
 
