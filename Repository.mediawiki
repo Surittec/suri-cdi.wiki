@@ -1,17 +1,17 @@
-= Repository
+= Repository =
 
 Com o objetivo de facilitar e reutilizar código de persistência para as entidades, disponibilizou-se três suportes possíveis:
 : [[#Query|Query]];
 : [[#Support|Support]];
 : [[#Validation|Validation]];
 
-== Query
+== Query ==
 
 A classe JPQL é a principal.
 
-== Support
+== Support ==
 
-== Validation
+== Validation ==
 
 Validações são ações necessárias em qualquer sistema que trabalhe sobre um domínio específico de dados. Elas variam de acordo com os tipos de campos utilizados e podem ser específicas a certas regiões.
 
