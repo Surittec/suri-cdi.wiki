@@ -7,7 +7,118 @@ Com o objetivo de facilitar e reutilizar código de persistência para as entida
 
 == Support ==
 
+As operações de manipulação de entidades utilizando JPA são encapsuladas em duas classes
 
+=== EntityRepository ===
+
+Essa classe serve como suporte para que o desenvolvedor possa especializar a persistência para cada entidade. É possível, por exemplo, criar uma PessoaService herdando de EntityRepository e reaproveitar vários métodos de persistência dessa entidade, dando a comodidade ao desenvolvedor de implementar apenas as operações específicas que desejar.
+
+Dentre as diversas operações providas, temos:
+
+<source lang="java">
+/**
+ * Persist (new entity) or merge the given entity. The distinction on calling either
+ * method is done based on the primary key field being null or not.
+ * If this results in wrong behavior for a specific case, consider using the
+ * {@link org.apache.deltaspike.data.api.EntityManagerDelegate} which offers both
+ * {@code persist} and {@code merge}.
+ * @param entity            Entity to save.
+ * @return                  Returns the modified entity.
+ */
+public E save(E entity){
+	if (EntityUtil.isNew(entityManager, entity)){
+		entityManager.persist(entity);
+		return entity;
+	}
+	return entityManager.merge(entity);
+}
+
+/**
+ * Convenience access to {@link javax.persistence.EntityManager#remove(Object)}.
+ * @param entity            Entity to remove.
+ */
+public void remove(E entity){
+	entityManager.remove(contains(entity) ? entity : entityManager.merge(entity));
+}
+
+/**
+ * Convenience access to {@link javax.persistence.EntityManager#refresh(Object)}.
+ * @param entity            Entity to refresh.
+ */
+public void refresh(E entity){
+	entityManager.refresh(entity);
+}
+
+/**
+ * Remove the given entity from the persistence context, causing
+ * a managed entity to become detached.  Unflushed changes made
+ * to the entity if any (including removal of the entity),
+ * will not be synchronized to the database.  Entities which
+ * previously referenced the detached entity will continue to
+ * reference it.
+ * @param entity  entity instance
+ * @throws IllegalArgumentException if the instance is not an entity
+ */
+public void detach(E entity) {
+	entityManager.detach(entity);
+}
+
+/**
+ * Entity lookup by primary key. Convenicence method around
+ * {@link javax.persistence.EntityManager#find(Class, Object)}.
+ * @param primaryKey        DB primary key.
+ * @return                  Entity identified by primary or null if it does not exist.
+ */
+public E findBy(PK primaryKey){
+	return entityManager.find(type, primaryKey);
+}
+
+/**
+ * Lookup all existing entities of entity class {@code <E>}.
+ * @return                  List of entities, empty if none found.
+ */
+public List<E> findAll(){
+	return jpql().from(EntityUtil.getEntityName(entityManager, type)).getResultList(type);
+}
+
+/**
+ * Find entities by the given named query.
+ * @param namedQuery        Named Query
+ * @param params 	        Named Query parameters
+ * @return                  List of entities, empty if none found.
+ */
+public List<E> findByNamedQuery(String namedQuery, Map<String, Object> params){
+	TypedQuery<E> query = entityManager.createNamedQuery(namedQuery, type);
+	if(params != null){
+		for(String paramName : params.keySet()){
+			query.setParameter(paramName, params.get(paramName));
+		}
+	}
+	return query.getResultList();
+}
+
+/**
+ * Find single entity by the given named query.
+ * @param namedQuery        Named Query
+ * @param params 	        Named Query parameters
+ * @return                  Entity
+ */
+public E findUniqueByNamedQuery(String namedQuery, Map<String, Object> params){
+	TypedQuery<E> query = entityManager.createNamedQuery(namedQuery, type);
+	if(params != null){
+		for(String paramName : params.keySet()){
+			query.setParameter(paramName, params.get(paramName));
+		}
+	}
+	return query.getSingleResult();
+}
+</source>
+
+=== GenericEntityRepository ===
+
+<source lang="java">
+
+</source>
 
 == Query ==
 
