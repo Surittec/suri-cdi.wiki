@@ -27,7 +27,7 @@ Enfim, no nosso cotidiano vimos que basicamente 3 camadas são importantes e mui
 <br/>
 Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 ; [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]
-: Engloba a camada de Persistência e a camada de Negócio. Não define a tecnologia da camada de visão será utilizada. Ou seja, se o seu projeto não utilizar JSF, utilize apenas o módulo Core.
+: Engloba a camada de Persistência e a camada de Negócio. Não define a tecnologia da camada de visão será utilizada. Ou seja, se o seu projeto não utiliza JSF, utilize apenas o módulo Core.
 : Tecnologias que são utilizadas no módulo:
 :: * EJB 3.1
 :: * CDI
