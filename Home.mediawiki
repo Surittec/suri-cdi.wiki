@@ -1,5 +1,17 @@
 = Suri-CDI =
 
+=== O que é? ===
+No desenvolvimento de uma aplicação Java web nos deparamos com uma série de desafios como:
+* Como integrar todos os frameworks harmoniosamente?
+* Como contornar os comportamentos indesejados de alguns frameworks?
+* Como garantir a segurança?
+* Como prover e/ou reaproveitar classes facilitadoras das nossas camadas?
+* Como prover e/ou reaproveitar uma série de componentes comuns (CPF e etc)?
+* Etc
+
+A arquitetura SURI-CDI surge justamente na tentativa de resolver esses problemas que sempre enfrentamos nos projetos, otimizando no tempo de codificação, reaproveitando códigos e ajudando a produzir aplicações mais seguras e com menos erros.
+
+
 O projeto está dividido em sub módulos:
 * [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]: Camadas de negócio, com [[EJB|http://www.oracle.com/technetwork/java/javaee/ejb/index.html]] e [[CDI|http://weld.cdi-spec.org/]], e persistência, com [[JPA 2.0|http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html]];
 * [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]: Camada de apresentação, com [[JSF|https://javaserverfaces.java.net/]], [[Primefaces|http://www.primefaces.org/]] e [[Rewrite|http://ocpsoft.org/rewrite/]].
