@@ -1,4 +1,4 @@
-Para configurar o uso da arquitetura em seu projeto, basta realizar os poucos passos descritos a seguir:
+Para configurar o uso da arquitetura em seu projeto, basta realizar os passos descritos a seguir:
 
 == Maven ==
 
@@ -14,7 +14,7 @@ Informe o suri-repo para o maven:
 </source>
 
 == Projetos CDI ==
-Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o módulo util será automaticamente importado:
+Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o módulo [[utilitário|https://github.com/Surittec/suri-util]] será automaticamente importado. A documentação do uso deste módulo encontra-se [[Core|aqui]].
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
@@ -24,7 +24,7 @@ Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o
 </source>
 
 == Projetos JSF ==
-Caso o projeto seja Java Web com JSF, basta incluir no pom.xml a dependência abaixo. Dessa maneira, os módulos core e util serão automaticamente importados:
+Caso o projeto seja Java Web com JSF, basta incluir a dependência abaixo. Dessa maneira, os módulos [[Core|core]] e [[utilitário|https://github.com/Surittec/suri-util]] serão automaticamente importados. A documentação do uso deste módulo encontra-se [[Faces|aqui]].
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
