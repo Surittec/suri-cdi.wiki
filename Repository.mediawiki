@@ -1,9 +1,9 @@
 = Repository
 
 Com o objetivo de facilitar e reutilizar código de persistência para as entidades, disponibilizou-se três suportes possíveis:
-: [[Query|#Query]];
-: [[Support|#Support]];
-: [[Validation|#Validation]];
+: [[#Query|Query]];
+: [[#Support|Support]];
+: [[#Validation|Validation]];
 
 == Query
 
