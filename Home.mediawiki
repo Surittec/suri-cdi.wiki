@@ -26,8 +26,14 @@ Enfim, no nosso cotidiano vimos que basicamente 3 camadas são importantes e mui
 
 <br/>
 Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
-* [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]: Camadas de negócio, com [[EJB|http://www.oracle.com/technetwork/java/javaee/ejb/index.html]] e [[CDI|http://weld.cdi-spec.org/]], e persistência, com [[JPA 2.0|http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html]];
-* [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]: Camada de apresentação, com [[JSF|https://javaserverfaces.java.net/]], [[Primefaces|http://www.primefaces.org/]] e [[Rewrite|http://ocpsoft.org/rewrite/]].
+; [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]
+: Engloba a camada de Persistência e a camada de Negócio
+: Tecnologias que são utilizadas no módulo:
+:: * [[EJB|http://www.oracle.com/technetwork/java/javaee/ejb/index.html]]
+:: * [[CDI|http://weld.cdi-spec.org/]]
+:: * [[JPA 2.0|http://www.oracle.com/technetwork/java/javaee/tech/persistence-jsp-140049.html]];
+; [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]
+: Camada de apresentação, com [[JSF|https://javaserverfaces.java.net/]], [[Primefaces|http://www.primefaces.org/]] e [[Rewrite|http://ocpsoft.org/rewrite/]].
 
 Além disso, possuí dependências com outras bibliotecas utilitárias:
 * [[Util|https://github.com/Surittec/suri-util]]: Utilitários para todas as arquiteturas desenvolvidas.
