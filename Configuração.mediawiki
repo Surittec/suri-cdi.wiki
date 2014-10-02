@@ -1,1 +1,12 @@
 Para configurar o uso da arquitetura em seu projeto, basta realizar os poucos passos descritos a seguir:
+
+== Maven ==
+Inclua a dependência no pom.xml
+
+<source lang="xml">
+<dependency>
+	<groupId>br.com.surittec</groupId>
+	<artifactId>suri-cdi-faces</artifactId>
+	<version>1.0.0</version>
+</dependency>
+</source>
