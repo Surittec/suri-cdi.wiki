@@ -33,6 +33,7 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 :: * CDI
 :: * JPA 2
 :: * [[DeltaSpike Core|https://deltaspike.apache.org/]]
+:: * [[Suri-Util|https://github.com/Surittec/suri-util]]
 ; [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]
 : Camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
 : Tecnologias que são utilizadas no módulo:
