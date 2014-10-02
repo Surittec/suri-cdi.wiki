@@ -20,3 +20,9 @@ A API em <code>javax.validation</code> fornece uma série de anotações que per
 O Suri-CDI possui facilidades para trabalhar com esses tipos de dados. O pacote <code>br.com.surittec.suricdi.core.validation</code> contem anotações para que o Java Bean Validation seja capaz de interpretar e validar um determinado campo.
 
 A arquitetura especializa esse comportamento e disponibiliza as validações para os campos de CPF, CNPJ e E-mail da seguinte maneira:
+
+<source lang="java">
+@Cpf
+@Column(name = "cpf", length = 11, unique = true, nullable = false)
+private String cpf;
+</source>
