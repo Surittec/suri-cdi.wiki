@@ -220,6 +220,12 @@ Mas para facilitar um pouco a vida, provemos os seguintes esteriótipos:
 :: É o mesmo que: @Named + @RequestScoped
 
 
+Desta forma, sua controladora pode ser criada da seguinte forma:
+<source lang="java">
+@ViewController
+public class ListarPessoasController extends Controller
+</source>
+
 === Interceptadores ===
 
 
