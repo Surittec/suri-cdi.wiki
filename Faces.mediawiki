@@ -3,6 +3,6 @@ O módulo Faces representa a camada de apresentação, com a definição de que 
 
 Neste módulo são utilizadas as tecnologias:
 * JSF 2
-* Rewrite
-* Primefaces
+* [[Rewrite|http://ocpsoft.org/rewrite/]]
+* [[Primefaces|http://primefaces.org/]]
 
