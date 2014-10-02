@@ -1,6 +1,6 @@
 = Faces =
-Camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
-Tecnologias que são utilizadas no módulo:
+O módulo Faces representa a camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
+Neste módulo são utilizadas as tecnologias:
 * JSF 2
 * Rewrite
 * Primefaces
