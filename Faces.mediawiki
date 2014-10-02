@@ -10,7 +10,14 @@ Neste módulo são utilizadas as tecnologias:
 
 == Controladoras ==
 === Suporte ===
-Para facilitar o desenvolvimento das controladoras, foi desenvolvida a classe abstrata [[Controller|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/controller/Controller.java]], que possui uma série de métodos facilitadores, como:
+Para facilitar o desenvolvimento das controladoras, foi desenvolvida a classe abstrata [[Controller|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/controller/Controller.java]], que possui uma série de métodos facilitadores.
+
+Para utilizá-la basta que sua controladora estenda a classe Controller:
+<source lang="java">
+public class ListarPessoasController extends Controller
+</source>
+
+Ao estender a classe Controller sua controladora poderá usufruir de métodos facilitadores como:
 
 ; Método invocado quando uma view é iniciada (sobreescreva!)
 <source lang="java">
