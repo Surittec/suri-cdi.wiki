@@ -197,7 +197,27 @@ protected String getMessageFromBundle(String bundleName, String key, Object ... 
  */
 protected void resetComponent(String componentClientId)
 </source>
+
+
 === Esteriótipos ===
+Na versão atual do CDI e do JSF há o problema de que o escopo de View não é suportado pelo CDI. Para utilizar o escopo de View a sua controladora deverá ser uma ManageBean e não um bean gerenciado pelo CDI. O problema é que perde-se uma série de vantagens providas pelo CDI, como, por exemplo, interceptadores.
+
+A arquitetura Suri-CDI corrige o problema (fonte DeltaSpike)! Logo, é possível criar a sua controladora da seguinte forma:
+<source lang="java">
+@Named
+@ViewScoped
+public class ListarPessoasController extends Controller
+</source>
+
+Mas para facilitar um pouco a vida, provemos os seguintes esteriótipos:
+:;@ApplicationController
+:: É o mesmo que: @Named + @ApplicationScoped
+:;@SessionController
+:: É o mesmo que: @Named + @SessionScoped
+:;@ViewController
+:: É o mesmo que: @Named + @ViewScoped
+:;@RequestController
+:: É o mesmo que: @Named + @RequestScoped
 
 
 === Interceptadores ===
