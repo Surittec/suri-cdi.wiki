@@ -12,18 +12,9 @@ Informe o suri-repo para o maven:
 	</repository>
 </repositories>
 </source>
-<br/>
-Caso o projeto for Java Web com JSF, basta incluir no pom.xml a dependência:
-<source lang="xml">
-<dependency>
-	<groupId>br.com.surittec</groupId>
-	<artifactId>suri-cdi-faces</artifactId>
-	<version>1.0.0</version>
-</dependency>
-</source>
-Dessa maneira, os módulos core e util serão automaticamente importados.
-<br/>
-Se o projeto for apenas utilizando CDI, inclua a dependência:
+
+== Projetos CDI ==
+Se o projeto utilizar apenas CDI, inclua a dependência abaixo. Dessa maneira, o módulo util será automaticamente importado:
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
@@ -31,4 +22,27 @@ Se o projeto for apenas utilizando CDI, inclua a dependência:
 	<version>1.0.0</version>
 </dependency>
 </source>
-De maneira similar a anterior, teremos o projeto Util importado.
+
+== Projetos JSF ==
+Caso o projeto seja Java Web com JSF, basta incluir no pom.xml a dependência abaixo. Dessa maneira, os módulos core e util serão automaticamente importados:
+<source lang="xml">
+<dependency>
+	<groupId>br.com.surittec</groupId>
+	<artifactId>suri-cdi-faces</artifactId>
+	<version>1.0.0</version>
+</dependency>
+</source>
+Nesse caso, ainda é necessário configurar o Interceptor para tratar as mensagens das exceções negociais:
+<source lang="xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://java.sun.com/xml/ns/javaee 
+        http://java.sun.com/xml/ns/javaee/beans_1_0.xsd">
+	
+	<interceptors>
+		<class>br.com.surittec.suricdi.faces.interceptor.impl.BusinessExceptionInterceptor</class>
+	</interceptors>
+	
+</beans>
+</source>
