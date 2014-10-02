@@ -3,5 +3,7 @@
 [[Configuração|Configuração]]
 
 [[Core|Core]]
+* [[Repository|Repository]]
+* [[Service|Service]]
 
 [[Faces|Faces]]
