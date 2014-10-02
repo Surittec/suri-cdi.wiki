@@ -1,6 +1,6 @@
 = Suri-CDI =
 
-=== O que é? ===
+== O que é? ==
 No desenvolvimento de uma aplicação Java web nos deparamos com uma série de desafios como:
 * Como integrar todos os frameworks harmoniosamente?
 * Como contornar os comportamentos indesejados de alguns frameworks?
