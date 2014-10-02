@@ -44,4 +44,4 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 === Quickstart ===
 Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta [[example|https://github.com/Surittec/suri-cdi/tree/master/example]] na raiz do projeto.
 
-Caso queira já partir para criação de seu projeto comece pela guia de [[Configuração|Configuração]].
+Caso queira já partir para criação de seu projeto, comece pela guia de [[Configuração|Configuração]].
