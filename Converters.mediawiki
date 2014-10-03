@@ -49,7 +49,7 @@ Conversor de strings vazias para null.
 public class EmptyToNullConverter implements Converter
 </source>
 
-Não há a necessidade de fazer nada!
+Não há a necessidade de fazer nada para utilizá-lo!
 
 = Enumerações =
 Conversor de enums.
