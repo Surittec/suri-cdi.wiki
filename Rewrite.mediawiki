@@ -28,7 +28,7 @@ public String requestAction() {
 }
 </source>
 
-Não se esqueça de que os parâmetros injetados em seu bean também deve possuir a anotação @Deferred para que a injeção siga o escopo correto do bean. Exemplo:
+Não se esqueça de que os parâmetros injetados em seu bean também devem possuir a anotação @Deferred para que a injeção siga o escopo correto do bean. Exemplo:
 
 <source lang="java">
 @Parameter
