@@ -1,3 +1,7 @@
+__TOC__
+
+= Components =
+
 Para facilitar o uso dos conversores e dos validadores a arquitetura provê uma série de componentes facelets que podem ser usados em conjunto com os diversos componentes (JSF, Primefaces e etc) de forma harmoniosa e não intrusiva.
 
 Além disso, alguns componentes já incluem máscaras jquery em campos que necessitam, como cpf, cnpj, data e numérico. Ainda sobre máscaras, o componente InputMask do Primefaces foi sobrescrito para utilização com máscaras jquery do meiomask, que possuem um poder muito maior que as máscaras padrões do Primefaces.
@@ -13,17 +17,17 @@ xmlns:s="http://www.surittec.com.br/jsf/ui"
 xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </source>
 
-<br/>
-; CNPJ
-: Insere automaticamente no campo o conversor de cnpj, o validador de cnpj e a máscara de cnpj.
-: Deve ser utilizado com o inputMask do Primefaces!
+
+== CNPJ ==
+Insere automaticamente no campo o conversor de cnpj, o validador de cnpj e a máscara de cnpj.
+; Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="cnpj" value="#{controller.cnpj}">
     <s:cnpj />
 </p:inputMask>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -37,10 +41,10 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |True: pula automaticamente para o próximo campo quando preenchido
 |}
 
-<br/>
-; CPF
-: Insere automaticamente no campo o conversor de cpf, o validador de cpf e a máscara de cpf.
-: Deve ser utilizado com o inputMask do Primefaces!
+
+== CPF ==
+Insere automaticamente no campo o conversor de cpf, o validador de cpf e a máscara de cpf.
+; Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="cpf" value="#{controller.cpf}">
     <s:cpf />
