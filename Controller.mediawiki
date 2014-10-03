@@ -204,9 +204,12 @@ public class ListarPessoasController extends Controller
 </source>
 
 Mas para facilitar um pouco a vida, provemos os seguintes esteriótipos:
-:;@ApplicationController
-:: É o mesmo que: @Named + @ApplicationScoped
-:;@SessionController
+=== @ApplicationController ===
+É o mesmo que: 
+: @Named
+: @ApplicationScoped
+
+=== @SessionController ===
 :: É o mesmo que: @Named + @SessionScoped
 :;@ViewController
 :: É o mesmo que: @Named + @ViewScoped
