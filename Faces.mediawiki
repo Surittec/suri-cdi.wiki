@@ -479,9 +479,32 @@ xmlns:s="http://www.surittec.com.br/jsf/ui"
 xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </source>
 
-; Cnpj
+; CNPJ
+: Insere automaticamente no campo o conversor de cnpj, o validador de cnpj e a máscara de cnpj.
 <source lang="xml">
 <p:inputMask id="cnpj" value="#{controller.cnpj}">
+    <s:cnpj />
+</p:inputMask>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|autoTab
+|false
+|false
+|True: pula automaticamente para o próximo campo quando preenchido
+|}
+
+; CPF
+: Insere automaticamente no campo o conversor de cpf, o validador de cpf e a máscara de cpf.
+<source lang="xml">
+<p:inputMask id="cpf" value="#{controller.cpf}">
     <s:cpf />
 </p:inputMask>
 </source>
