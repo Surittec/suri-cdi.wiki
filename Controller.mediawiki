@@ -11,7 +11,7 @@ public class ListarPessoasController extends Controller
 
 Ao estender a classe Controller sua controladora poderá usufruir de métodos facilitadores como:
 
-=== Método invocado quando uma view é iniciada (sobrescreva!) ===
+=== Método invocado quando uma view é iniciada ===
 <source lang="java">
 /**
  * Acao invocada sempre que a tela for iniciada.
@@ -23,6 +23,8 @@ Ao estender a classe Controller sua controladora poderá usufruir de métodos fa
 @IgnorePostback
 public String requestAction()
 </source>
+
+Para utilizá-lo sobrescreva em sua controller.
 
 === Métodos para serem utilizados nas views ===
 <source lang="java">
@@ -58,7 +60,7 @@ public boolean filterIgnoreCase(Object value, Object filter, Locale locale)
 public void resetForm(ActionEvent event)
 </source>
 
-; Métodos auxiliares para serem utilizados na controladora
+=== Métodos auxiliares para serem utilizados na controller ===
 <source lang="java">
 /**
  * Retorna a referencia do FacesContext.
