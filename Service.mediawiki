@@ -161,9 +161,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void isNull(Object value, String message, Object ... messageParams){
-		if(value != null) throw new BusinessException(message, messageParams);
-	}
+	public static void isNull(Object value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> não é nulo e, se for, lança uma <code>BusinessException</code>.
@@ -173,9 +171,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void notNull(Object value, String message, Object ... messageParams){
-		if (value == null) throw new BusinessException(message, messageParams);
-	}
+	public static void notNull(Object value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> possui conteúdo textual e, se não tiver, lança uma <code>BusinessException</code>.
@@ -185,9 +181,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void notEmpty(String value, String message, Object ... messageParams){
-		if (value == null || value.trim().length() == 0) throw new BusinessException(message, messageParams);
-	}
+	public static void notEmpty(String value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> possui elementos inseridos e, se não tiver, lança uma <code>BusinessException</code>.
@@ -197,10 +191,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void notEmpty(Collection<?> value, String message, Object ... messageParams){
-		notNull(value, message, messageParams);
-		if (value.isEmpty()) throw new BusinessException(message, messageParams);
-	}
+	public static void notEmpty(Collection<?> value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> é nulo ou não possui conteúdo textual e, se tiver,
@@ -211,9 +202,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void isEmpty(String value, String message, Object ... messageParams){
-		if (value != null && value.trim().length() > 0) throw new BusinessException(message, messageParams);
-	}
+	public static void isEmpty(String value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> é nulo ou não possui elementos inseridos e, se tiver,
@@ -224,9 +213,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void isEmpty(Collection<?> value, String message, Object ... messageParams){
-		if (value != null && !value.isEmpty()) throw new BusinessException(message, messageParams);
-	}
+	public static void isEmpty(Collection<?> value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>value</code> é nulo ou não possui elementos inseridos e, se tiver,
@@ -237,9 +224,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static <T> void isEmpty(T[] value, String message, Object ... messageParams){
-		if (value != null && value.length > 0) throw new BusinessException(message, messageParams);
-	}
+	public static <T> void isEmpty(T[] value, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>condition</code> é válida, se não, lança uma <code>BusinessException</code>.
@@ -249,9 +234,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void isTrue(boolean condition, String message, Object ... messageParams){
-		if(!condition) throw new BusinessException(message, messageParams);
-	}
+	public static void isTrue(boolean condition, String message, Object ... messageParams);
 	
 	/**
 	 * Valida se <code>condition</code> não é válida, se for, lança uma <code>BusinessException</code>.
@@ -261,9 +244,7 @@ public abstract class Assert {
 	 * @param message
 	 * @param messageParams
 	 */
-	public static void isFalse(boolean condition, String message, Object ... messageParams){
-		if(condition) throw new BusinessException(message, messageParams);
-	}
+	public static void isFalse(boolean condition, String message, Object ... messageParams);
 }
 </source>
 
