@@ -4,67 +4,67 @@ A arquitetura traz uma série de conversores que são comumente criados no desen
 
 Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
 
-= Conversor de CNPJ =
+= CNPJ =
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CnpjConverter")
 public class CnpjConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.CnpjConverter"/>
 </source>
 
-= Conversor de CPF =
+= CPF =
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CpfConverter")
 public class CpfConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.CpfConverter"/>
 </source>
 
-= Conversor de Data =
-: Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+= Data =
+Utilize o componente, será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.DateConverter")
 public class DateConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:attribute name="DateConverter.PATTERN_ATTR" value="dd/MM/yyyy"/>
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.DateConverter"/>
 </source>
 
-= Conversor de Strings vazias para null =
-: Não há a necessidade de fazer nada!
+= Strings vazias para null =
+Não há a necessidade de fazer nada!
 <source lang="java">
 @FacesConverter(forClass = String.class)
 public class EmptyToNullConverter implements Converter
 </source>
 
-= Conversor de Enumerações =
+= Enumerações =
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.EnumConverter")
 public class EnumConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.EnumConverter"/>
 </source>
 
-= Conversor de Numéricos =
-: Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+= Numéricos =
+Utilize o componente, será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.NumberConverter")
 public class NumberConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.NumberConverter" />
 <f:attribute name="locale" value="#{locale}"/>
@@ -73,13 +73,13 @@ public class NumberConverter implements Converter
 <f:attribute name="convertionType" value="#{convertionType}"/>
 </source>
 
-= Conversor de Objetos =
+= Objetos =
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.SimpleObjectConverter")
 public class SimpleObjectConverter implements Converter
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.SimpleObjectConverter"/>
 </source>
