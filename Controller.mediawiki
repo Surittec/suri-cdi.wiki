@@ -204,22 +204,52 @@ public class ListarPessoasController extends Controller
 </source>
 
 Mas para facilitar um pouco a vida, provemos os seguintes esteriótipos:
+
 === @ApplicationController ===
 É o mesmo que: 
 : @Named
 : @ApplicationScoped
 
+<br/>
+Utilização
+<source lang="java">
+@ApplicationController
+public class ListarPessoasController extends Controller
+</source>
+
 === @SessionController ===
-:: É o mesmo que: @Named + @SessionScoped
-:;@ViewController
-:: É o mesmo que: @Named + @ViewScoped
-:;@RequestController
-:: É o mesmo que: @Named + @RequestScoped
+É o mesmo que: 
+: @Named
+: @SessionScoped
 
 <br/>
-Desta forma, sua controladora pode ser criada da seguinte forma:
+Utilização
+<source lang="java">
+@SessionController
+public class ListarPessoasController extends Controller
+</source>
+
+=== @ViewController ===
+É o mesmo que:
+: @Named
+: @ViewScoped
+
+<br/>
+Utilização
 <source lang="java">
 @ViewController
+public class ListarPessoasController extends Controller
+</source>
+
+=== @RequestController ===
+É o mesmo que: 
+: @Named
+: @RequestScoped
+
+<br/>
+Utilização
+<source lang="java">
+@RequestController
 public class ListarPessoasController extends Controller
 </source>
 
