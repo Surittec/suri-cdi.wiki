@@ -84,7 +84,24 @@ public <E> E findUniqueByNamedQuery(Class<E> entityClass, String namedQuery, Map
 
 == Exceção de Negócio ==
 
+Os EJBs permitem o controle transacional pelo lançamento de exceções. Cada chamada pode ter um escopo  diferente ou estendido e é o lançamento de uma ''javax.ejb.ApplicationException'' que informa ao ''container'' que a transação atual deve realizar um rollback.
 
+A <code>br.com.surittec.suricdi.core.exception.BusinessException</code> é uma ''ApplicationException'' própria para realizar esse controle transacional e não necessita de ser explicitamente declara, pois é uma ''RuntimeException''. Essa exceção recebe, via construtor, um código de mensagem e possíveis parâmetros para essa mensagem. Um exemplo de sua utilização é no [[Faces|módulo faces]] que configura um Interceptor para capturar essas exceções e apresentar de maneira amigável para os usuários no padrão JSF.
+
+<source lang="java">
+@ApplicationException(rollback = true)
+public class BusinessException extends RuntimeException{
+	
+	public BusinessException(String message, Object ... params){
+		addMessage(message, params);
+	}
+	
+	public BusinessException(Message message){
+		addMessage(message);
+	}
+
+}
+</source>
 
 == Mão na massa ==
 
