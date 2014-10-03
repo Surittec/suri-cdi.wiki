@@ -268,10 +268,11 @@ Não se esqueça de que os parâmetros injetados em seu bean também deve possui
 private String idPessoa;
 </source>
 
-
+<br/>
 ; SecureHttpConfigurationProvider
 Outro suporte que a arquitetura fornece é a classe [[SecureHttpConfigurationProvider|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/rewrite/provider/SecureHttpConfigurationProvider.java]] que ajuda na configuração do Rewrite provendo uma melhor segurança para as aplicações. 
 
+<br/>
 Caso o usuário tente navegar para uma url que não está mapeada pelo Rewrite, o status 404 será retornado. Para que ainda seja possível o mapeamento de urls via anotação, nessa classe foi informado a prioridade 101, pois as anotações possuem prioridade 100.
 
 Desta forma, caso o usuário tente navegar para uma url que não foi definida nem nas anotações e nem via provider, o status 404 será retornado.
