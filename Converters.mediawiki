@@ -1,10 +1,12 @@
 __TOC__
 
+= Converters =
+
 A arquitetura traz uma série de conversores que são comumente criados no desenvolvimento das aplicação, principalmente brasileiras. Praticamente todos os conversores criados são utilizados em componentes que a arquitetura provê, logo não precisariam ser utilizados diretamente, mas sim, via componente.
 
 Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
 
-= CNPJ =
+== CNPJ ==
 Conversor de CNPJ.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CnpjConverter")
@@ -16,7 +18,7 @@ Utilização
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.CnpjConverter"/>
 </source>
 
-= CPF =
+== CPF ==
 Conversor de CPF.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CpfConverter")
@@ -28,7 +30,7 @@ Utilização
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.CpfConverter"/>
 </source>
 
-= Data =
+== Data ==
 Conversor de data.
 Utilize o componente "date" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
@@ -42,7 +44,7 @@ Utilização
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.DateConverter"/>
 </source>
 
-= Strings vazias para null =
+== Strings vazias para null ==
 Conversor de strings vazias para null.
 <source lang="java">
 @FacesConverter(forClass = String.class)
@@ -51,7 +53,7 @@ public class EmptyToNullConverter implements Converter
 
 Não há a necessidade de fazer nada para utilizá-lo!
 
-= Enumerações =
+== Enumerações ==
 Conversor de enums.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.EnumConverter")
@@ -63,7 +65,7 @@ Utilização
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.EnumConverter"/>
 </source>
 
-= Numéricos =
+== Numéricos ==
 Conversor de números.
 Utilize o componente "number" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
@@ -80,7 +82,7 @@ Utilização
 <f:attribute name="convertionType" value="#{convertionType}"/>
 </source>
 
-= Objetos =
+== Objetos ==
 Conversor de objetos.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.SimpleObjectConverter")
