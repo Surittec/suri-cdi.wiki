@@ -565,7 +565,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |-
 |beforeThenMessage
 |false
-|javax.faces.validator.Date / javax.faces.validator.Date.detail
+|
 |Mensagem caso a validação beforeThen falhe.
 |-
 |afterThen
@@ -575,7 +575,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |-
 |afterThenMessage
 |false
-|javax.faces.validator.Date / javax.faces.validator.Date.detail
+|
 |Mensagem caso a validação afterThen falhe.
 |}
 
