@@ -8,7 +8,11 @@ Os componentes dessa camada estão divididos em:
 
 == Suporte ==
 
+=== Service ===
+
 A principal classe de suporte é a <code>br.com.surittec.suricdi.core.service.Service</code>, proporcionado aos EJBs que a estendem um escopo transacional definido, TransactionAttributeType.REQUIRED. Além do tipo de propagação de transação, suas classes também herdarão um <code>org.slf4j.Logger</code> para registro correto de logs.
+
+=== EntityService ===
 
 Outra classe de suporte muito importante para o desenvolvimento é a <code>br.com.surittec.suricdi.core.service.EntityService</code>. Esta classe também pode ser especializada nos EJBs dos projetos.
 
