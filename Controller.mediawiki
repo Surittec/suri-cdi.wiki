@@ -1,5 +1,4 @@
-== Controladoras ==
-=== Suporte ===
+== Suporte ==
 Para facilitar o desenvolvimento das controladoras, foi desenvolvida a classe abstrata [[Controller|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/controller/Controller.java]], que possui uma série de métodos facilitadores.
 
 Para utilizá-la basta que sua controladora estenda a classe Controller:
@@ -189,7 +188,7 @@ protected void resetComponent(String componentClientId)
 </source>
 
 
-=== Esteriótipos ===
+== Esteriótipos ==
 Na versão atual do CDI e do JSF há o problema de que o escopo de View não é suportado pelo CDI. Para utilizar o escopo de View a sua controladora deverá ser uma ManageBean e não um bean gerenciado pelo CDI. O problema é que perde-se uma série de vantagens providas pelo CDI, como, por exemplo, interceptadores.
 
 A arquitetura Suri-CDI corrige o problema (fonte DeltaSpike)! Logo, é possível criar a sua controladora da seguinte forma:
@@ -216,7 +215,7 @@ Desta forma, sua controladora pode ser criada da seguinte forma:
 public class ListarPessoasController extends Controller
 </source>
 
-=== Interceptadores ===
+== Interceptadores ==
 ;@BusinessMessages
 Este interceptador é responsável por capturar as [[BusinessException|https://github.com/Surittec/suri-cdi/blob/master/core/src/main/java/br/com/surittec/suricdi/core/exception/BusinessException.java]] e transformá-las em mensagens de erro do JSF. Ou seja, ao lançar uma BusinessException na camada de Negócio, não é necessário que na controladora tenha o tratamento da exceção, pois será realizado automaticamente por este interceptador.
 
