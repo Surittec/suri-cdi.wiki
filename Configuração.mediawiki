@@ -19,7 +19,7 @@ Inclua a dependência:
 <dependency>
 	<groupId>br.com.surittec</groupId>
 	<artifactId>suri-cdi-core</artifactId>
-	<version>1.0.0</version>
+	<version>${suri-cdi.version}</version>
 </dependency>
 </source>
 
@@ -31,7 +31,7 @@ Inclua a dependência:
 <dependency>
 	<groupId>br.com.surittec</groupId>
 	<artifactId>suri-cdi-faces</artifactId>
-	<version>1.0.0</version>
+	<version>${suri-cdi.version}</version>
 </dependency>
 </source>
 
