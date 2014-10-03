@@ -479,4 +479,12 @@ xmlns:s="http://www.surittec.com.br/jsf/ui"
 xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </source>
 
+; Cnpj
+<source lang="xml">
+<p:inputMask id="cpfInput" value="#{manterPessoaController.pessoa.cpf}" styleClass="form-control" required="true">
+    <s:cpf />
+</p:inputMask>
+</source>
+
+
 == Utilitários ==
