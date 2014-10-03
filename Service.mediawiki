@@ -1,6 +1,10 @@
 = Service =
 
+A camada de serviço é onde dever estar a lógica de negócio do sistema. Para os componentes negociais, utilizou-se a tecnologia de EJB Lite para criação dos Beans e controle transacional.
 
+Os componentes dessa camada estão divididos em:
+: [[Service#Suporte|Suporte]];
+: [[Service#Exceção de Negócio|Exceção de Negócio]];
 
 == Suporte ==
 
