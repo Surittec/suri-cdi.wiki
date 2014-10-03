@@ -347,6 +347,24 @@ public class DateConverter implements Converter
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.DateConverter"/>
 </source>
 
+; Conversor de Strings vazias para null
+: Não há a necessidade de fazer nada!
+<source lang="java">
+@FacesConverter(forClass = String.class)
+public class EmptyToNullConverter implements Converter
+</source>
+
+; Conversor de Enumerações
+<source lang="java">
+@FacesConverter("br.com.surittec.suricdi.faces.converter.EnumConverter")
+public class EnumConverter implements Converter
+</source>
+
+: Utilização
+<source lang="xml">
+<f:converter converterId="br.com.surittec.suricdi.faces.converter.EnumConverter"/>
+</source>
+
 
 == Validadores ==
 
