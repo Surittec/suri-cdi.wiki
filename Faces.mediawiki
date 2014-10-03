@@ -473,4 +473,10 @@ Veja como utilizar máscaras meiomask em componentes Primefaces:
 <p:inputMask id="cnpj" value="#{controller.cnpj}" mask="mask:'99.999.999/9999-99'"/>
 </source>
 
+Para utilização dos componentes da arquitetura é necessário que, primeiramente, o namespace seja definido:
+<source lang="xml">
+xmlns:s="http://www.surittec.com.br/jsf/ui"
+xmlns:sf="http://www.surittec.com.br/jsf/fn"
+</source>
+
 == Utilitários ==
