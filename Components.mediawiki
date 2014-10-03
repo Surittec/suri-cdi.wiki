@@ -51,7 +51,7 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 </p:inputMask>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -66,17 +66,16 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 |}
 
 
-<br/>
-; Data
-: Insere automaticamente no campo o conversor de data, o validador de data e a máscara de data.
-: Deve ser utilizado com o inputMask do Primefaces!
+== Data ==
+Insere automaticamente no campo o conversor de data, o validador de data e a máscara de data.
+; Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="data" value="#{controller.data}">
     <s:date />
 </p:inputMask>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -121,9 +120,8 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 |}
 
 
-<br/>
-; Email
-: Insere automaticamente no campo o validador de email.
+== Email ==
+Insere automaticamente no campo o validador de email.
 <source lang="xml">
 <h:inputText id="email" value="#{controller.email}">
     <s:email />
@@ -131,9 +129,9 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 </source>
 
 
-<br/>
-; Enum
-: Insere automaticamente no campo o conversor de enum.
+
+== Enum ==
+Insere automaticamente no campo o conversor de enum.
 <source lang="xml">
 <h:selectOneMenu id="tipoPessoa" value="#{controller.tipoPessoa}">
    <s:enum noSelectionLabel="#{messages['global.selecione']}"/>
@@ -141,7 +139,7 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 </h:selectOneMenu>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -156,11 +154,10 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 |}
 
 
-<br/>
-; Match
-: Insere automaticamente no campo o validador de comparação de campos.
-: Coloque sempre no segundo campo, devido a ordem de validação de campos no JSF.
-: Validará apenas se o primeiro e o segundo campos forem válidos.
+== Match ==
+Insere automaticamente no campo o validador de comparação de campos.
+; Coloque sempre no segundo campo, devido a ordem de validação de campos no JSF.
+; Validará apenas se o primeiro e o segundo campos forem válidos.
 <source lang="xml">
 <h:inputText id="email" value="#{controller.email}">
    <s:email />
@@ -172,7 +169,7 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 </h:inputText>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -192,17 +189,16 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 |}
 
 
-<br/>
-; Number
-: Insere automaticamente no campo o conversor de números e a máscara numérica.
-: Deve ser utilizado com o inputMask do Primefaces!
+== Number ==
+Insere automaticamente no campo o conversor de números e a máscara numérica.
+; Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="valor" value="#{controller.valor}">
    <s:number />
 </p:inputMask>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
@@ -242,9 +238,8 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 |}
 
 
-<br/>
-; Object
-: Insere automaticamente no campo o conversor de objetos.
+== Object ==
+Insere automaticamente no campo o conversor de objetos.
 <source lang="xml">
 <h:selectOneMenu id="pessoa" value="#{controller.pessoa}">
    <s:object noSelectionLabel="#{messages['global.selecione']}"/>
@@ -252,7 +247,7 @@ Insere automaticamente no campo o conversor de cpf, o validador de cpf e a másc
 </h:selectOneMenu>
 </source>
 
-: Informações
+Informações
 {|
 |-
 !Opções
