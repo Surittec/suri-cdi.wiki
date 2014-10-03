@@ -479,6 +479,7 @@ xmlns:s="http://www.surittec.com.br/jsf/ui"
 xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </source>
 
+<br/>
 ; CNPJ
 : Insere automaticamente no campo o conversor de cnpj, o validador de cnpj e a máscara de cnpj.
 <source lang="xml">
@@ -501,6 +502,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |True: pula automaticamente para o próximo campo quando preenchido
 |}
 
+<br/>
 ; CPF
 : Insere automaticamente no campo o conversor de cpf, o validador de cpf e a máscara de cpf.
 <source lang="xml">
@@ -522,5 +524,60 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |false
 |True: pula automaticamente para o próximo campo quando preenchido
 |}
+
+
+<br/>
+; Data
+: Insere automaticamente no campo o conversor de data, o validador de data e a máscara de data.
+<source lang="xml">
+<p:inputMask id="data" value="#{controller.data}">
+    <s:date />
+</p:inputMask>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|autoTab
+|false
+|false
+|True: pula automaticamente para o próximo campo quando preenchido
+|-
+|pattern
+|false
+|dd/MM/yyyy
+|Pattern da data
+|-
+|mask
+|false
+|39/19/9999
+|Máscara da data para o pattern informado e acordo com o meiomask
+|-
+|beforeThen
+|false
+|
+|Valida se o componente e anterior ao componente informado. Pode ser informado "today", "tomorrow" ou "yesterday" para validar a data.
+|-
+|beforeThenMessage
+|false
+|javax.faces.validator.Date / javax.faces.validator.Date.detail
+|Mensagem caso a validação beforeThen falhe.
+|-
+|afterThen
+|false
+|
+|Valida se o componente e posterior ao componente informado. Pode ser informado "today", "tomorrow" ou "yesterday" para validar a data.
+|-
+|afterThenMessage
+|false
+|javax.faces.validator.Date / javax.faces.validator.Date.detail
+|Mensagem caso a validação afterThen falhe.
+|}
+
 
 == Utilitários ==
