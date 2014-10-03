@@ -92,39 +92,50 @@ A <code>br.com.surittec.suricdi.core.exception.BusinessException</code> é uma '
 @ApplicationException(rollback = true)
 public class BusinessException extends RuntimeException{
 	
-	public BusinessException(String message, Object ... params){
-		addMessage(message, params);
-	}
+	/**
+	 * Instancia uma nova BusinessException com uma mensagem de código <code>message</code>
+	 * e com possíveis parâmetros em <code>params</code>.
+	 */
+	public BusinessException(String message, Object ... params);
 	
-	public BusinessException(Message message){
-		addMessage(message);
-	}
+	/**
+	 * Instancia uma nova BusinessException contendo a <code>Message</code> passada por
+	 * parâmetro.
+	 */
+	public BusinessException(Message message);
 
-	public static void throwMessage(String message, Object ... messageParams){
-		throw new BusinessException(message, messageParams);
-	}
+	/**
+	 * Instancia e lança uma nova BusinessException com uma mensagem de valor
+	 * <code>message</code> e com possíveis parâmetros em <code>params</code>.
+	 */
+	public static void throwMessage(String message, Object ... messageParams);
 	
-	public static void throwMessage(Message message){
-		throw new BusinessException(message);
-	}
+	/**
+	 * Instancia e lança uma nova BusinessException contendo a
+	 * <code>Message</code> passada por parâmetro.
+	 */
+	public static void throwMessage(Message message);
 	
-	public static void throwMessageWithCode(String code, String message, Object ... messageParams){
-		BusinessException be = new BusinessException();
-		be.addMessageWithCode(code, message, messageParams);
-		throw be;
-	}
+	/**
+	 * Instancia e lança uma nova BusinessException com uma mensagem de código
+	 * <code>code</code>, uma mensagem <code>message</code> e com possíveis parâmetros
+	 * em <code>messageParams</code>.
+	 */
+	public static void throwMessageWithCode(String code, String message, Object ... messageParams);
 
-	public static void throwMessageWithComponent(String component, String message, Object ... messageParams){
-		BusinessException be = new BusinessException();
-		be.addMessageWithComponent(component, message, messageParams);
-		throw be;
-	}
+	/**
+	 * Instancia e lança uma nova BusinessException com uma mensagem específica de um campo
+	 * <code>component</code>, uma mensagem <code>message</code> e com possíveis parâmetros
+	 * em <code>messageParams</code>.
+	 */
+	public static void throwMessageWithComponent(String component, String message, Object ... messageParams);
 	
-	public static void throwMessageWithCodeAndComponent(String code, String component, String message, Object ... messageParams){
-		BusinessException be = new BusinessException();
-		be.addMessageWithCodeAndComponent(code, component, message, messageParams);
-		throw be;
-	}
+	/**
+	 * Instancia e lança uma nova BusinessException com uma mensagem de código
+	 * <code>code</code>, específica de um campo <code>component</code>, uma mensagem
+	 * <code>message</code> e com possíveis parâmetros em <code>messageParams</code>.
+	 */
+	public static void throwMessageWithCodeAndComponent(String code, String component, String message, Object ... messageParams);
 	
 }
 </source>
