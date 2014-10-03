@@ -236,6 +236,7 @@ A classe suporte Controller já possui essa anotação, logo todas as controlado
 == Rewrite ==
 Vemos no framework [[Rewrite|http://ocpsoft.org/rewrite/]] um potencial e facilidades que consideramos essenciais para o desenvolvimento de qualquer aplicação web. Hoje em dia é muito comum o uso de urls amigáveis devido a série de vantagens e melhor usabilidade para o usuário.
 
+; Request Action
 Para facilitar a utilização do framework, implementamos na classe Controller o método requestAction, que já possui as anotações necessárias para chamada quando uma view for iniciada. Além disso, possui as anotações para correta integração com os escopos do bean. Para utilizar o método basta sobrescrevê-lo e retorna nulo se quiser continuar na navegação, ou retornar a viewId para ir para outra página. Veja um exemplo de utilização desse método:
 
 <source lang="java">
@@ -256,6 +257,14 @@ public String requestAction() {
 		return Navigate.to(ListarPessoasController.class).withoutRedirect().build();
 	}
 }
+</source>
+
+Não se esqueça de que os parâmetros injetados em seu bean também deve possuir a anotação @Deferred para que a injeção siga o escopo correto do bean. Exemplo:
+
+<source lang="java">
+@Parameter
+@Deferred
+private String idPessoa;
 </source>
 
 == Conversores ==
