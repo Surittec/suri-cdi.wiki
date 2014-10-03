@@ -5,6 +5,7 @@ A arquitetura traz uma série de conversores que são comumente criados no desen
 Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
 
 = CNPJ =
+Conversor de CNPJ.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CnpjConverter")
 public class CnpjConverter implements Converter
@@ -16,6 +17,7 @@ Utilização
 </source>
 
 = CPF =
+Conversor de CPF.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CpfConverter")
 public class CpfConverter implements Converter
@@ -27,7 +29,8 @@ Utilização
 </source>
 
 = Data =
-Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+Conversor de data.
+Utilize o componente "date" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.DateConverter")
 public class DateConverter implements Converter
@@ -40,13 +43,16 @@ Utilização
 </source>
 
 = Strings vazias para null =
-Não há a necessidade de fazer nada!
+Conversor de strings vazias para null.
 <source lang="java">
 @FacesConverter(forClass = String.class)
 public class EmptyToNullConverter implements Converter
 </source>
 
+Não há a necessidade de fazer nada!
+
 = Enumerações =
+Conversor de enums.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.EnumConverter")
 public class EnumConverter implements Converter
@@ -58,7 +64,8 @@ Utilização
 </source>
 
 = Numéricos =
-Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+Conversor de números.
+Utilize o componente "number" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.NumberConverter")
 public class NumberConverter implements Converter
@@ -74,6 +81,7 @@ Utilização
 </source>
 
 = Objetos =
+Conversor de objetos.
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.SimpleObjectConverter")
 public class SimpleObjectConverter implements Converter
