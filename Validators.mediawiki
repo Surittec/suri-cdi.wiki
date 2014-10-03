@@ -1,37 +1,43 @@
+__TOC__
+
+= Validators =
 A arquitetura traz uma série de validadores que são comumente criados no desenvolvimento das aplicação, principalmente brasileiras. Praticamente todos os validadores criados são utilizados em componentes que a arquitetura provê, logo não precisariam ser utilizados diretamente, mas sim, via componente.
 
 Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
 
-; Validador de CNPJ
+== CNPJ ==
+Validador de CNPJ.
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.CnpjValidator")
 public class CnpjValidator implements Validator
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:validator validatorId="br.com.surittec.suricdi.faces.validator.CnpjValidator"/>
 </source>
 
-; Validador de CPF
+== CPF ==
+Validador de CPF.
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.CpfValidador")
 public class CpfValidador implements Validator
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:validator validatorId="br.com.surittec.suricdi.faces.validator.CpfValidador"/>
 </source>
 
-; Validador de Data
-: Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+== Data ==
+Validador de data.
+Utilize o componente "date" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.DateValidator")
 public class DateValidator implements Validator
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:validator validatorId="br.com.surittec.suricdi.faces.validator.DateValidator"/>
 <f:attribute name="beforeThen" value="#{beforeThen}"/>
@@ -40,25 +46,27 @@ public class DateValidator implements Validator
 <f:attribute name="afterThenMessage" value="#{afterThenMessage}"/>
 </source>
 
-; Validador de Email
+== Email ==
+Validador de email.
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.EmailValidator")
 public class EmailValidator implements Validator
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:validator validatorId="br.com.surittec.suricdi.faces.validator.EmailValidator"/>
 </source>
 
-; Validador de Comparação de Campos
-: Utilize o componente, será bem mais fácil para utilizar todos os recursos!
+== Match ==
+Validador de comparação de campos.
+Utilize o componente "match" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.MatchValidator")
 public class MatchValidator implements Validator
 </source>
 
-: Utilização
+Utilização
 <source lang="xml">
 <f:validator validatorId="br.com.surittec.suricdi.faces.validator.MatchValidator"/>
 <f:attribute name="with" value="#{with}"/>
