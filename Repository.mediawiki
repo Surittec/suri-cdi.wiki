@@ -100,6 +100,12 @@ public List<E> findByNamedQuery(String namedQuery, Map<String, Object> params);
 public E findUniqueByNamedQuery(String namedQuery, Map<String, Object> params);
 </source>
 
+Para utilizar o EntityRepository como base da sua classe de persistência basta seguir o exemplo:
+
+<source lang="java">
+public class PessoaRepository extends EntityRepository<Pessoa, Long>{}
+</source>
+
 === GenericEntityRepository ===
 
 O GenericEntityRepository é uma classe abstrata que provê os mesmos métodos que a EntityRepository, mas com a possibilidade de ser aplicável a qualquer entidade do projeto.
