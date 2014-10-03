@@ -1,11 +1,11 @@
 = Repository =
 
 Com o objetivo de facilitar e reutilizar código de persistência para as entidades, disponibilizou-se três suportes possíveis:
+: [[Repository#Suporte|Suporte]];
 : [[Repository#Query|Query]];
-: [[Repository#Support|Support]];
 : [[Repository#Validation|Validation]];
 
-== Support ==
+== Suporte ==
 
 O Suri-CDI disponibiliza os métodos da JPA em classes de suporte para facilitar a construção de repositórios. Para isso, basta que em seu projeto haja uma fábrica para o EntityManager, como por exemplo:
 
