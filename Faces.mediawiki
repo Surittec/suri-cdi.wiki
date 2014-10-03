@@ -312,8 +312,7 @@ A arquitetura traz uma série de conversores que são comumente criados no desen
 
 Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
 
-; CnpjConverter
-: Conversor de CNPJ
+; Conversor de CNPJ
 <source lang="java">
 @FacesConverter("br.com.surittec.suricdi.faces.converter.CnpjConverter")
 public class CnpjConverter implements Converter
@@ -324,7 +323,16 @@ public class CnpjConverter implements Converter
 <f:converter converterId="br.com.surittec.suricdi.faces.converter.CnpjConverter"/>
 </source>
 
+; Conversor de CPF
+<source lang="java">
+@FacesConverter("br.com.surittec.suricdi.faces.converter.CpfConverter")
+public class CpfConverter implements Converter
+</source>
 
+: Utilização
+<source lang="xml">
+<f:converter converterId="br.com.surittec.suricdi.faces.converter.CpfConverter"/>
+</source>
 == Validadores ==
 
 
