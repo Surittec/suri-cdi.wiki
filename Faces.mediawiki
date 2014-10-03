@@ -19,7 +19,7 @@ public class ListarPessoasController extends Controller
 
 Ao estender a classe Controller sua controladora poderá usufruir de métodos facilitadores como:
 
-; Método invocado quando uma view é iniciada (sobreescreva!)
+; Método invocado quando uma view é iniciada (sobrescreva!)
 <source lang="java">
 /**
  * Acao invocada sempre que a tela for iniciada.
