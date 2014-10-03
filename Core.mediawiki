@@ -1,3 +1,5 @@
+_TOC_
+
 = Core =
 
 O módulo core foi concebido para auxiliar o desenvolvimento de aplicações que utilizem os padrões negociais do JEE6. Para isso, adotou-se o CDI e o EJB como tecnologias padrão para o desenvolvimento de componentes, e a JPA para persistência de dados.
