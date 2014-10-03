@@ -481,10 +481,21 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 
 ; Cnpj
 <source lang="xml">
-<p:inputMask id="cpfInput" value="#{manterPessoaController.pessoa.cpf}" styleClass="form-control" required="true">
+<p:inputMask id="cnpj" value="#{controller.cnpj}">
     <s:cpf />
 </p:inputMask>
 </source>
+
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|autoTab
+|false
+|false
+|Pula automaticamente para o próximo campo quando preenchido
 
 
 == Utilitários ==
