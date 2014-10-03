@@ -239,6 +239,7 @@ Vemos no framework [[Rewrite|http://ocpsoft.org/rewrite/]] um potencial e facili
 ; Request Action
 Para facilitar a utilização do framework, implementamos na classe Controller o método requestAction, que já possui as anotações necessárias para chamada quando uma view for iniciada. Além disso, possui as anotações para correta integração com os escopos do bean. Para utilizar o método basta sobrescrevê-lo e retorna nulo se quiser continuar na navegação, ou retornar a viewId para ir para outra página. Veja um exemplo de utilização desse método:
 
+<br/>
 <source lang="java">
 @Override
 public String requestAction() {
@@ -266,6 +267,36 @@ Não se esqueça de que os parâmetros injetados em seu bean também deve possui
 @Deferred
 private String idPessoa;
 </source>
+
+
+; SecureHttpConfigurationProvider
+Outro suporte que a arquitetura fornece é a classe [[SecureHttpConfigurationProvider|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/rewrite/provider/SecureHttpConfigurationProvider.java]] que ajuda na configuração do Rewrite provendo uma melhor segurança para as aplicações. 
+
+Caso o usuário tente navegar para uma url que não está mapeada pelo Rewrite, o status 404 será retornado. Para que ainda seja possível o mapeamento de urls via anotação, nessa classe foi informado a prioridade 101, pois as anotações possuem prioridade 100.
+
+Desta forma, caso o usuário tente navegar para uma url que não foi definida nem nas anotações e nem via provider, o status 404 será retornado.
+
+Para utilizar a classe é necessário estendê-la. Confira:
+
+<source lang="java">
+@RewriteConfiguration
+public class RewriteConfigurationProvider extends SecureHttpConfigurationProvider {
+
+	@Override
+	public ConfigurationBuilder getConfigurationBuilder(final ServletContext context) {
+		return ConfigurationBuilder.begin()
+				
+				.addRule(Join.path("/").to("/view/home.xhtml"))
+				.addRule(Join.path("/403").to("/view/403.xhtml").withInboundCorrection())
+				.addRule(Join.path("/404").to("/view/404.xhtml").withInboundCorrection())
+				.addRule(Join.path("/500").to("/view/500.xhtml").withInboundCorrection())
+				
+		;
+	}
+
+}
+</source>
+
 
 == Conversores ==
 
