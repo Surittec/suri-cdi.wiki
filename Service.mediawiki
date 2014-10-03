@@ -100,6 +100,83 @@ public class BusinessException extends RuntimeException{
 		addMessage(message);
 	}
 
+	public static void throwMessage(String message, Object ... messageParams){
+		throw new BusinessException(message, messageParams);
+	}
+	
+	public static void throwMessage(Message message){
+		throw new BusinessException(message);
+	}
+	
+	public static void throwMessageWithCode(String code, String message, Object ... messageParams){
+		BusinessException be = new BusinessException();
+		be.addMessageWithCode(code, message, messageParams);
+		throw be;
+	}
+
+	public static void throwMessageWithComponent(String component, String message, Object ... messageParams){
+		BusinessException be = new BusinessException();
+		be.addMessageWithComponent(component, message, messageParams);
+		throw be;
+	}
+	
+	public static void throwMessageWithCodeAndComponent(String code, String component, String message, Object ... messageParams){
+		BusinessException be = new BusinessException();
+		be.addMessageWithCodeAndComponent(code, component, message, messageParams);
+		throw be;
+	}
+	
+}
+</source>
+
+=== Assert ===
+
+Para facilitar ainda mais o lançamento das exceções de negócio, a arquitetura disponibiliza a classe abstrata <code>br.com.surittec.suricdi.core.util.Assert</code>. Seus métodos fazem validações nos parâmetros recebidos e, em caso de falha, lança a exceção com o código também passado.
+
+<source lang="java">
+public abstract class Assert {
+	
+	public static void isNull(Object value, String message, Object ... messageParams){
+		if(value != null) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void notNull(Object value, String message, Object ... messageParams){
+		if (value == null) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void notEmpty(String value, String message, Object ... messageParams){
+		if (value == null || value.trim().length() == 0) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void notEmpty(Collection<?> value, String message, Object ... messageParams){
+		notNull(value, message, messageParams);
+		if (value.isEmpty()) throw new BusinessException(message, messageParams);
+	}
+	
+	public static <T> void notEmpty(T[] value, String message, Object ... messageParams){
+		notNull(value, message, messageParams);
+		if(value.length == 0) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void isEmpty(String value, String message, Object ... messageParams){
+		if (value != null && value.trim().length() > 0) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void isEmpty(Collection<?> value, String message, Object ... messageParams){
+		if (value != null && !value.isEmpty()) throw new BusinessException(message, messageParams);
+	}
+	
+	public static <T> void isEmpty(T[] value, String message, Object ... messageParams){
+		if (value != null && value.length > 0) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void isTrue(boolean condition, String message, Object ... messageParams){
+		if(!condition) throw new BusinessException(message, messageParams);
+	}
+	
+	public static void isFalse(boolean condition, String message, Object ... messageParams){
+		if(condition) throw new BusinessException(message, messageParams);
+	}
 }
 </source>
 
