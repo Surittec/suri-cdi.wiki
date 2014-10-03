@@ -588,7 +588,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 : Insere automaticamente no campo o validador de email.
 <source lang="xml">
 <h:inputText id="email" value="#{controller.email}">
-    <s:cpf />
+    <s:email />
 </h:inputText>
 </source>
 
@@ -616,5 +616,42 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |
 |Label para opção vazia.
 |}
+
+
+<br/>
+; Match
+: Insere automaticamente no campo o validador de comparação de campos.
+: Coloque sempre no segundo campo, devido a ordem de validação de campos no JSF.
+: Validará apenas se o primeiro campo for válido e se o segundo for válido.
+<source lang="xml">
+<h:inputText id="email" value="#{controller.email}">
+   <s:email />
+</h:inputText>
+
+<h:inputText id="emailConfirm" value="#{controller.emailConfirm}">
+   <s:email />
+   <s:match with="email"/>
+</h:inputText>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|with
+|true
+|
+|Componente que será comparado com este.
+|-
+|message
+|false
+|
+|Mensagem caso a validação falhe.
+|}
+
 
 == Utilitários ==
