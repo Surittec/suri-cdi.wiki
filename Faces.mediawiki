@@ -298,6 +298,7 @@ public class RewriteConfigurationProvider extends SecureHttpConfigurationProvide
 }
 </source>
 
+Assim, o usuário não poderá navegar para as páginas diretamente (http://localhost:8080/example/view/home.xhtml), apenas via url amigável.
 
 == Conversores ==
 
