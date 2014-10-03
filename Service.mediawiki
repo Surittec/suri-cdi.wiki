@@ -105,7 +105,7 @@ public class BusinessException extends RuntimeException{
 
 == Mão na massa ==
 
-Segue um exemplo de class de serviço em um projeto com a utilização dos padrões de suporte da arquitetura.
+Segue um exemplo de classe de serviço em um projeto com a utilização dos padrões de suporte da arquitetura.
 
 <source lang="java">
 @Stateless
