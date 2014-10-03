@@ -4,7 +4,7 @@ A camada de serviço é onde dever estar a lógica de negócio do sistema. Para 
 
 Os componentes dessa camada estão divididos em:
 : [[Service#Suporte|Suporte]];
-: [[Service#Exceção de Negócio|Exceção de Negócio]];
+: [[Service#exceção-de-negócio|Exceção de Negócio]];
 
 == Suporte ==
 
