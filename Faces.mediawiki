@@ -482,6 +482,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 <br/>
 ; CNPJ
 : Insere automaticamente no campo o conversor de cnpj, o validador de cnpj e a máscara de cnpj.
+: Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="cnpj" value="#{controller.cnpj}">
     <s:cnpj />
@@ -505,6 +506,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 <br/>
 ; CPF
 : Insere automaticamente no campo o conversor de cpf, o validador de cpf e a máscara de cpf.
+: Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="cpf" value="#{controller.cpf}">
     <s:cpf />
@@ -529,6 +531,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 <br/>
 ; Data
 : Insere automaticamente no campo o conversor de data, o validador de data e a máscara de data.
+: Deve ser utilizado com o inputMask do Primefaces!
 <source lang="xml">
 <p:inputMask id="data" value="#{controller.data}">
     <s:date />
@@ -578,6 +581,16 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |
 |Mensagem caso a validação afterThen falhe.
 |}
+
+
+<br/>
+; Email
+: Insere automaticamente no campo o validador de email.
+<source lang="xml">
+<h:inputText id="email" value="#{controller.email}">
+    <s:cpf />
+</h:inputText>
+</source>
 
 
 == Utilitários ==
