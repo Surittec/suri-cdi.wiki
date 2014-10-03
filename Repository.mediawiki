@@ -1,6 +1,6 @@
 = Repository =
 
-Com o objetivo de facilitar e reutilizar código de persistência para as entidades, disponibilizou-se três suportes possíveis:
+Com o objetivo de facilitar e reutilizar código de persistência para as entidades, disponibilizou-se três tipos de suporte para rotinas de persistências:
 : [[Repository#Suporte|Suporte]];
 : [[Repository#Query|Query]];
 : [[Repository#Validation|Validation]];
