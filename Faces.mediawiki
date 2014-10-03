@@ -308,6 +308,21 @@ public class RewriteConfigurationProvider extends SecureHttpConfigurationProvide
 Assim, o usuário não poderá navegar para as páginas diretamente (http://localhost:8080/example/view/home.xhtml), apenas via url amigável.
 
 == Conversores ==
+A arquitetura traz uma série de conversores que são comumente criados no desenvolvimento das aplicação, principalmente brasileiras. Praticamente todos os conversores criados são utilizados em componentes que a arquitetura provê, logo não precisariam ser utilizados diretamente, mas sim, via componente.
+
+Entretanto, será demonstrado como utilizá-los independentemente, sem ser via componente.
+
+; CnpjConverter
+: Conversor de CNPJ
+<source lang="java">
+@FacesConverter("br.com.surittec.suricdi.faces.converter.CnpjConverter")
+public class CnpjConverter implements Converter
+</source>
+
+: Utilização
+<source lang="xml">
+<f:converter converterId="br.com.surittec.suricdi.faces.converter.CnpjConverter"/>
+</source>
 
 
 == Validadores ==
