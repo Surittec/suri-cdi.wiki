@@ -704,4 +704,28 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |}
 
 
+<br/>
+; Object
+: Insere automaticamente no campo o conversor de objetos.
+<source lang="xml">
+<h:selectOneMenu id="pessoa" value="#{controller.pessoa}">
+   <s:object noSelectionLabel="#{messages['global.selecione']}"/>
+   <f:selectItems value="#{controller.pessoas}" var="p" itemLabel="#{p.nome}" />
+</h:selectOneMenu>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|noSelectionLabel
+|false
+|
+|Label para opção vazia.
+|}
+
 == Utilitários ==
