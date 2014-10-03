@@ -486,6 +486,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </p:inputMask>
 </source>
 
+: Informações
 {|
 |-
 !Opções
@@ -496,7 +497,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |autoTab
 |false
 |false
-|Pula automaticamente para o próximo campo quando preenchido
+|True: pula automaticamente para o próximo campo quando preenchido
 |}
 
 == Utilitários ==
