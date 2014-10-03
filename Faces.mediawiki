@@ -593,4 +593,28 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 </source>
 
 
+<br/>
+; Enum
+: Insere automaticamente no campo o conversor de enum.
+<source lang="xml">
+<h:selectOneMenu id="tipoPessoa" value="#{controller.tipoPessoa}">
+   <s:enum noSelectionLabel="#{messages['global.selecione']}"/>
+   <f:selectItems value="#{controller.tipos}" var="t" itemLabel="#{t.descricao}" />
+</h:selectOneMenu>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|noSelectionLabel
+|false
+|
+|Label para opção vazia.
+|}
+
 == Utilitários ==
