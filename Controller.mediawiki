@@ -1,3 +1,5 @@
+__TOC__
+
 = Suporte =
 Para facilitar o desenvolvimento das controladoras, foi desenvolvida a classe abstrata [[Controller|https://github.com/Surittec/suri-cdi/blob/master/faces/src/main/java/br/com/surittec/suricdi/faces/controller/Controller.java]], que possui uma série de métodos facilitadores.
 
