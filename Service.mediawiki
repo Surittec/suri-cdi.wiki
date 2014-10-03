@@ -16,7 +16,9 @@ A principal classe de suporte é a <code>br.com.surittec.suricdi.core.service.Se
 
 Outra classe de suporte muito importante para o desenvolvimento é a <code>br.com.surittec.suricdi.core.service.EntityService</code>. Esta classe também pode ser especializada nos EJBs dos projetos.
 
-Como a ''EntityService'' herda da ''Service'', ela já possui o escopo transacional definido, além disso, alguns métodos genéricos já estão disponibilizados. Utilizando um ''GenericEntityRepository'' informado por um método abstrato, o ''EntityService'' facilita o trabalho de desenvolvimento com os seguintes métodos:
+Como a ''EntityService'' herda da ''Service'', ela já possui o escopo transacional definido, além disso, alguns métodos genéricos já estão disponibilizados. O modo de uso dessa classe pode ser visto na seção [[Service#mão-na-massa|Mão na massa]]
+
+Utilizando um ''GenericEntityRepository'' informado por um método abstrato, o ''EntityService'' facilita o trabalho de desenvolvimento com os seguintes métodos:
 
 <source lang="java">
 /**
