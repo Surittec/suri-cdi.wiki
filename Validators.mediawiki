@@ -31,7 +31,7 @@ Utilização
 
 == Data ==
 Validador de data.
-Utilize o componente "date" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
+; Utilize o componente "date" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.DateValidator")
 public class DateValidator implements Validator
@@ -60,7 +60,7 @@ Utilização
 
 == Match ==
 Validador de comparação de campos.
-Utilize o componente "match" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
+; Utilize o componente "match" da arquitetura. Será bem mais fácil para utilizar todos os recursos!
 <source lang="java">
 @FacesValidator("br.com.surittec.suricdi.faces.validator.MatchValidator")
 public class MatchValidator implements Validator
