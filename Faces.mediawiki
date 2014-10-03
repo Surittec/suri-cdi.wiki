@@ -230,6 +230,7 @@ public class ListarPessoasController extends Controller
 ;@BusinessMessages
 Este interceptador é responsável por capturar as [[BusinessException|https://github.com/Surittec/suri-cdi/blob/master/core/src/main/java/br/com/surittec/suricdi/core/exception/BusinessException.java]] e transformá-las em mensagens de erro do JSF. Ou seja, ao lançar uma BusinessException na camada de Negócio, não é necessário que na controladora tenha o tratamento da exceção, pois será realizado automaticamente por este interceptador.
 
+<br/>
 Exemplo:
 <source lang="java">
 @ViewController
@@ -237,8 +238,7 @@ Exemplo:
 public class ManterPessoaController
 </source>
 
-<br/>
-;A classe suporte Controller já possui essa anotação, logo todas as controladoras que estendam de Controller já terão o interceptor ativado, não sendo necessário adicionar a anotação em sua controladora.
+:;A classe suporte Controller já possui essa anotação, logo todas as controladoras que estendam de Controller já terão o interceptor ativado, não sendo necessário adicionar a anotação em sua controladora.
 
 == Rewrite ==
 Vemos no framework [[Rewrite|http://ocpsoft.org/rewrite/]] um potencial e facilidades que consideramos essenciais para o desenvolvimento de qualquer aplicação web. Hoje em dia é muito comum o uso de urls amigáveis devido a série de vantagens e melhor usabilidade para o usuário.
