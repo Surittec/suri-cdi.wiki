@@ -622,7 +622,7 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 ; Match
 : Insere automaticamente no campo o validador de comparação de campos.
 : Coloque sempre no segundo campo, devido a ordem de validação de campos no JSF.
-: Validará apenas se o primeiro campo for válido e se o segundo for válido.
+: Validará apenas se o primeiro e o segundo campos forem válidos.
 <source lang="xml">
 <h:inputText id="email" value="#{controller.email}">
    <s:email />
@@ -651,6 +651,56 @@ xmlns:sf="http://www.surittec.com.br/jsf/fn"
 |false
 |
 |Mensagem caso a validação falhe.
+|}
+
+
+<br/>
+; Number
+: Insere automaticamente no campo o conversor de números e a máscara numérica.
+: Deve ser utilizado com o inputMask do Primefaces!
+<source lang="xml">
+<p:inputMask id="valor" value="#{controller.valor}">
+   <s:number />
+</p:inputMask>
+</source>
+
+: Informações
+{|
+|-
+!Opções
+!Required
+!Default
+!Descrição
+|-
+|autoTab
+|false
+|false
+|True: pula automaticamente para o próximo campo quando preenchido.
+|-
+|alowNegative
+|false
+|false
+|True: Permite números negativos no campo.
+|-
+|convertionType
+|false
+|
+|Pode ser informado para qual tipo o campo deverá ser convertido. Exemplo: java.lang.Short
+|-
+|integerDigits
+|false
+|12
+|Número de dígitos inteiros
+|-
+|fractionDigits
+|false
+|2
+|Número de dígitos decimais
+|-
+|locale
+|false
+|View root locale
+|Locale
 |}
 
 
