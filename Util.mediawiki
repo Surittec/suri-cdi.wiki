@@ -8,7 +8,7 @@ Para facilitar o desenvolvimento, algumas classes utilitárias foram criadas e p
 
 Classe utilitária para funções rotineiras e comuns com o desenvolvimento com JSF.
 
-; Praticamente todos os métodos da FecesUtil foram linkados com atalhos na classe Controller. Desta forma, sua controladora já possuirá todos os facilitadores dessa classe.
+; Praticamente todos os métodos da FecesUtils foram linkados com atalhos na classe Controller. Desta forma, sua controladora já possuirá todos os facilitadores dessa classe.
 
 Facilidades
 
