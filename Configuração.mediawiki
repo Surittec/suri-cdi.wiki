@@ -17,7 +17,7 @@ Informe o suri-repo para o maven:
 Inclua a dependência:
 <source lang="xml">
 <dependency>
-	<groupId>br.com.surittec</group Id>
+	<groupId>br.com.surittec</>
 	<artifactId>suri-cdi-core</artifact Id>
 	<version>${suri-cdi.version}</version>
 </dependency>
