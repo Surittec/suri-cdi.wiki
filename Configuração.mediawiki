@@ -18,7 +18,7 @@ Inclua a dependência:
 <source lang="xml">
 <dependency>
 	<groupId>br.com.surittec</groupId>
-	<artifactId>suri-cdi-core</artifact Id>
+	<artifactId>suri-cdi-core</artifactId>
 	<version>${suri-cdi.version}</version>
 </dependency>
 </source>
