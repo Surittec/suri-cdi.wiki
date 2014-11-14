@@ -17,8 +17,8 @@ Informe o suri-repo para o maven:
 Inclua a dependência:
 <source lang="xml">
 <dependency>
-	<groupId>br.com.surittec</groupId>
-	<artifactId>suri-cdi-core</artifactId>
+	<groupId>br.com.surittec</groupd>
+	<artifactId>suri-cdi-core</artifactd>
 	<version>${suri-cdi.version}</version>
 </dependency>
 </source>
@@ -29,8 +29,8 @@ Saiba mais sobre esse módulo [[Core|aqui]].
 Inclua a dependência:
 <source lang="xml">
 <dependency>
-	<groupId>br.com.surittec</groupId>
-	<artifactId>suri-cdi-faces</artifactId>
+	<groupId>br.com.surittec</groupd>
+	<artifactId>suri-cdi-faces</artifactd>
 	<version>${suri-cdi.version}</version>
 </dependency>
 </source>
