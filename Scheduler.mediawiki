@@ -1,6 +1,5 @@
 = Suri-Scheduler =
 
-== O que é? ==
 O Suri-CDI-Scheduler é uma biblioteca que integra o Quartz ao CDI, facilitando a configuração das classes de jobs, sua manipulação e a auditoria de suas execuções. Por utilizar a ferramenta Quartz internamente, é possível administrar a execução desses jobs via banco de dados, mantendo a integridade de sua execução mesmo que o sistema esteja dentro de um cluster.
 
 Para configurar um job em seu sistema basta fazer o seguinte:
