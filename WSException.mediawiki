@@ -17,7 +17,7 @@ import javax.xml.bind.annotation.XmlElement;
 @WebService(name = "PessoaService",
 			serviceName = "PessoaService",
 			portName = "PessoaServicePort",
-			targetNamespace = "http://www.surittec.com.br/sistemas/service/pessoa")
+			targetNamespace = "http://www.surittec.com.br/exemplo/wservice/pessoa")
 @WebServiceInterceptor
 public interface PessoaService {
 
