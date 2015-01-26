@@ -5,7 +5,7 @@
 [[Core|Core]]
 * [[Repository|Repository]]
 * [[Service|Service]]
-* [[Web Service|WSException]]
+* [[WSException|Web Service]]
 
 [[Faces|Faces]]
 * [[Controller|Controller]]
