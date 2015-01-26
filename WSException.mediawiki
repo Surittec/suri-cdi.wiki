@@ -1,4 +1,7 @@
 = WSException =
 
-== O que é? ==
-As exceções trafegadas via web services
+As exceções utilizadas dentro da aplicação não precisam, necessariamente, ser conhecidas por outros sistemas. Estas podem ser personalizadas e ficar restritas ao domínio em que forem declaradas.
+
+As exceções trafegadas via web services devem ser, de maneira geral, corporativas. Todos os sistemas devem conhece-las e saber trata-las. Isso facilita o tratamento negocial de erros, independente de onde eles tenham sido ocasionados, em um serviço local ou remoto.
+
+A arquitetura possui um interceptor - que deve ser explicitamente declarado no <code>beans.xml</code> de sua aplicação - para tratar dessa conversão: <code>br.com.surittec.suricdi.core.webservice.interceptor.impl.WebServiceInterceptor</code>. Ele utilizará um implementação de <code>br.com.surittec.suricdi.core.webservice.exception.ServiceExceptionConverter</code> para converter as <code>BusinessException</code> lançadas pelos serviços do sistema em outras exceções que sejam adequadas aos contratos de comunicação dos sistemas alvo.
