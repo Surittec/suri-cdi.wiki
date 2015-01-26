@@ -27,7 +27,7 @@ Enfim, no nosso cotidiano vimos que basicamente 3 camadas são importantes e mui
 Em alguns casos, pode ser necessário acoplar outras características ao software que impliquem em novas camadas arquiteturais. Esses são os casos de agendar serviços do sistema (ex: jobs) ou expor funcionalidades (ex: web services). Embora não sejam partes fundamentais da arquitetura, estão prevista e podem ser normalmente utilizadas:
 ; Jobs (Batch)
 : Agendamento de serviços do sistema para serem executados de tempos em tempos. Serão controlados pelo framework Quartz e armazenados em banco de dados
-; Web services
+; [[Web services|https://github.com/Surittec/suri-cdi/wiki/WSException]]
 : Interfaces expostas por serviços do sistema via REST ou SOAP
 
 <br/>
