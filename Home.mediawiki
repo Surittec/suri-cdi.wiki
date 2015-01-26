@@ -50,7 +50,7 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 : Infraestrutura para agendar serviços e audita-los quando necessário.
 : Tecnologias que são utilizadas no módulo:
 :: * [[Quartz|http://quartz-scheduler.org/]]
-:: * [[DeltaSpike Core|https://deltaspike.apache.org/]]
+:: * [[DeltaSpike Scheduler|https://deltaspike.apache.org/documentation/scheduler.html]]
 == Quickstart ==
 Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta [[example|https://github.com/Surittec/suri-cdi/tree/master/example]] na raiz do projeto.
 
