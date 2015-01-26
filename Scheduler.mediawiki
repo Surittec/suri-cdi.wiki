@@ -32,5 +32,5 @@ public class DoStuffJob implements Job {
 }
 </source>
 
-== [[Suri-Quartz|https://github.com/Surittec/suri-quartz]] ==
-Uma importante dependência dessa biblioteca é o Suri-Quartz, core da integração do quartz com o auditoria personalizada. Ele escuta as operações do quartz e, quando necessário, grava informações de runtime da tarefa.
+== Suri-Quartz ==
+Uma importante dependência dessa biblioteca é o [[Suri-Quartz|https://github.com/Surittec/suri-quartz]], core da integração do quartz com o auditoria personalizada. Ele escuta as operações do quartz e, quando necessário, grava informações de runtime da tarefa.
