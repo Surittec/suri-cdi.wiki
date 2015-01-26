@@ -1,0 +1,4 @@
+= WSException =
+
+== O que é? ==
+As exceções trafegadas via web services
