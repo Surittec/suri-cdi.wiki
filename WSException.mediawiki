@@ -7,11 +7,18 @@ As exceções trafegadas via web services devem ser, de maneira geral, corporati
 A arquitetura possui um interceptor - que deve ser explicitamente declarado no <code>beans.xml</code> de sua aplicação - para tratar dessa conversão: <code>br.com.surittec.suricdi.core.webservice.interceptor.impl.WebServiceInterceptor</code>. Ele utilizará um implementação de <code>br.com.surittec.suricdi.core.webservice.exception.ServiceExceptionConverter</code> para converter as <code>BusinessException</code> lançadas pelos serviços do sistema em outras exceções que sejam adequadas aos contratos de comunicação dos sistemas alvo.
 
 <source lang="java">
+import br.com.surittec.suricdi.core.webservice.interceptor.impl.WebServiceInterceptor;
+
+import javax.jws.WebParam;
+import javax.jws.WebResult;
+import javax.jws.WebService;
+import javax.xml.bind.annotation.XmlElement;
+
 @WebService(name = "PessoaService",
 			serviceName = "PessoaService",
 			portName = "PessoaServicePort",
 			targetNamespace = "http://www.surittec.com.br/sistemas/service/pessoa")
-@br.com.surittec.suricdi.core.webservice.interceptor.impl.WebServiceInterceptor
+@WebServiceInterceptor
 public interface PessoaService {
 
 	@WebResult(name = "idPessoa")
