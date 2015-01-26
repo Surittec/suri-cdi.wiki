@@ -5,6 +5,7 @@
 [[Core|Core]]
 * [[Repository|Repository]]
 * [[Service|Service]]
+* [[Web Service|WSException]]
 
 [[Faces|Faces]]
 * [[Controller|Controller]]
@@ -13,3 +14,5 @@
 * [[Validators|Validators]]
 * [[Components|Components]]
 * [[Util|Util]]
+
+[[Scheduler|Scheduler]]
