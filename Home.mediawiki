@@ -35,22 +35,22 @@ Seguindo esse modelo de camadas, a arquitetura encontra-se modularizada em:
 ; [[Core|https://github.com/Surittec/suri-cdi/wiki/Core]]
 : Engloba a camada de Persistência, a camada de Negócio e a camada de Web Services, para os projetos que necessitarem. Não define a tecnologia da camada de visão que será utilizada. Ou seja, se o seu projeto não utiliza JSF, utilize apenas o módulo Core.
 : Tecnologias que são utilizadas no módulo:
-:: * EJB 3.1
-:: * CDI
-:: * JPA 2
-:: * [[DeltaSpike Core|https://deltaspike.apache.org/documentation/]]
-:: * [[Suri-Util|https://github.com/Surittec/suri-util]]
+::* EJB 3.1
+::* CDI
+::* JPA 2
+::* [[DeltaSpike Core|https://deltaspike.apache.org/documentation/]]
+::* [[Suri-Util|https://github.com/Surittec/suri-util]]
 ; [[Faces|https://github.com/Surittec/suri-cdi/wiki/Faces]]
 : Camada de apresentação, com a definição de que a tecnologia JSF deverá ser utilizada.
 : Tecnologias que são utilizadas no módulo:
-:: * JSF 2
-:: * [[Rewrite|http://ocpsoft.org/rewrite/]]
-:: * [[Primefaces|http://primefaces.org/]]
+::* JSF 2
+::* [[Rewrite|http://ocpsoft.org/rewrite/]]
+::* [[Primefaces|http://primefaces.org/]]
 ; [[Scheduler|https://github.com/Surittec/suri-cdi/wiki/Scheduler]]
 : Infraestrutura para agendar serviços e audita-los quando necessário.
 : Tecnologias que são utilizadas no módulo:
-:: * [[Quartz|http://quartz-scheduler.org/]]
-:: * [[DeltaSpike Core|https://deltaspike.apache.org/documentation/]]
+::* [[Quartz|http://quartz-scheduler.org/]]
+::* [[DeltaSpike Core|https://deltaspike.apache.org/documentation/]]
 == Quickstart ==
 Confira o exemplo que preparamos para utilização da arquitetura Suri-CDI que encontra-se na pasta [[example|https://github.com/Surittec/suri-cdi/tree/master/example]] na raiz do projeto.
 
