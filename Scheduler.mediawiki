@@ -34,3 +34,11 @@ public class DoStuffJob implements Job {
 
 == Suri-Quartz ==
 Uma importante dependência dessa biblioteca é o [[Suri-Quartz|https://github.com/Surittec/suri-quartz]], core da integração do quartz com o auditoria personalizada. Ele escuta as operações do quartz e, quando necessário, grava informações de runtime da tarefa.
+
+Todas as tarefas que estiverem anotadas com <code>@br.com.surittec.suriquartz.annotation.Audit</code> deverão ter as seguintes informações sobre sua execução gravadas em banco:
+::- Grupo do JOB;
+::- Nome do JOB;
+::- Timestamp de início da execução;
+::- Timestamp de fim da execução.
+
+Essa anotação acionará a extensão do quartz capaz de escutar e interceptar as chamadas às rotina e armazenará qual JOB foi invocado e as informações sobre sua duração. Em sua definição, pode ser passado o parâmetro <code>onlyTemporaryTrigger</code> para restringir a auditoria apenas às execuções feitas manualmente, fora do agendamento tradicional.
