@@ -8,7 +8,7 @@ Informe o suri-repo para o maven:
 	<repository>
 		<id>suri-repo</id>
 		<name>Suri-Repo</name>
-		<url>https://github.com/Surittec/suri-repo/raw/master/repo</url>
+		<url>https://raw.githubusercontent.com/Surittec/suri-repo/master</url>
 	</repository>
 </repositories>
 </source>
